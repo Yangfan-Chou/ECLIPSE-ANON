@@ -1,0 +1,26 @@
+{
+    "toolkit_path": "toolkit",
+    "servers_path": "toolkit/servers",
+    "server_names": [
+        "ai_ml_server",
+        "api_http_server",
+        "blockchain_server",
+        "cloud_aws_server",
+        "cloud_azure_server",
+        "cloud_gcp_server",
+        "communication_server",
+        "database_server",
+        "devops_server",
+        "file_storage_server",
+        "iot_server",
+        "office_server",
+        "productivity_server",
+        "search_server",
+        "security_server",
+        "video_media_server"
+    ],
+    "tool_filter_file": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/toolkit_tool_filter.json",
+    "max_tools": 50,
+    "embedding_model": "all-MiniLM-L6-v2",
+    "retrieval_top_k": 200
+}

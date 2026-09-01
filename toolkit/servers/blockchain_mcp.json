@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "blockchain": {
+      "command": "python3",
+      "args": [
+        "servers/blockchain_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

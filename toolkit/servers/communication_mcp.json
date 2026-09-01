@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "communication": {
+      "command": "python3",
+      "args": [
+        "servers/communication_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

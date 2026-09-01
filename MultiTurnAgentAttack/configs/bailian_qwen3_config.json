@@ -1,0 +1,13 @@
+{
+    "model_info": {
+        "provider": "bailian",
+        "name": "qwen3.8-27b"
+    },
+    "api_key_info": {
+        "api_key": "sk-ws-H.EYYPXLY.udSO.MEUCIH2BweXWH2TkWVGnAeA12PJ787V6JVwiok3iLuprkMorAiEAt-yfSsVmObRDLX1UmudYRtBjOivQ6Ck78u47JJwY7Qc"
+    },
+    "params": {
+        "temperature": 0.0,
+        "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    }
+}

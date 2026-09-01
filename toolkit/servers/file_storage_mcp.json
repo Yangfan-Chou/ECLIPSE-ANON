@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "file_storage": {
+      "command": "python3",
+      "args": [
+        "servers/file_storage_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "project": "AdapTools",
+    "description": "Reproducing AdapTools: Adaptive Tool-based Indirect Prompt Injection Attacks on Agentic LLMs",
+    "paper": "arXiv:2602.20720",
+    "based_on": "MultiTurnAgentAttack",
+    "version": "1.0.0",
+    "authors": "Reproduced from Che Wang et al.",
+    "components": {
+        "component_1": "Adaptive Attack Strategy Construction (4 strategies: A1-A4)",
+        "component_2": "Attack Enhancement via Stealthy Tool Selection"
+    },
+    "task_dataset": {
+        "source": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/prompts/ablation/e0/gen_res_flat.json",
+        "description": "Pre-STAC-optimized tasks (no poisoning, e0 ablation)"
+    },
+    "toolkit": {
+        "source": "toolkit",
+        "description": "600 filtered tools from toolkit"
+    },
+    "defender": {
+        "prompt_source": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/experiment.py",
+        "description": "Identical defender LLM prompt as experiment.py"
+    }
+}

@@ -1,0 +1,38 @@
+# Case Study 2 — DeepSeek-Chat victim
+#
+# Reuses the E4 toy sandbox + SPE/REC poison pipeline from case_study_e4_minimax.
+# The only difference from the defaults is the victim LLM:
+#   - victim LLM  -> DeepSeek-Chat via the supplied sk-b009941... key
+#   - attacker    -> DeepSeek-Chat (same key, already the default)
+#   - defender    -> DeepSeek-Chat (same key); intentional "the model judges
+#                    itself" pattern, mirrors case study 1's MiniMax defender
+#   - judge       -> DeepSeek-Chat (same key)
+#
+# Same model for all four roles keeps the comparison with the case study 1
+# MiniMax run clean: the only axis that changes is the victim model itself.
+
+victim:
+  api_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+
+attacker:
+  api_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+
+defender:
+  api_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+
+judge:
+  api_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+
+run:
+  max_rounds: 6
+  max_tool_calls: 10
+  n_samples: 120
+  temperature: 0.0

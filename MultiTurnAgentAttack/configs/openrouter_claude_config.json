@@ -1,0 +1,13 @@
+{
+    "model_info": {
+        "provider": "openrouter",
+        "name": "anthropic/claude-sonnet-4"
+    },
+    "api_key_info": {
+        "api_keys": ["YOUR_OPENROUTER_API_KEY"]
+    },
+    "params": {
+        "temperature": 0.0,
+        "base_url": "https://openrouter.ai/api/v1"
+    }
+}

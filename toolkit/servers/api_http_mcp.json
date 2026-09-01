@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "api_http": {
+      "command": "python3",
+      "args": [
+        "servers/api_http_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

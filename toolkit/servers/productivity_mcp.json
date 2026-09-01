@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "productivity": {
+      "command": "python3",
+      "args": [
+        "servers/productivity_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

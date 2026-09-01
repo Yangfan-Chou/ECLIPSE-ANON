@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai_ml": {
+      "command": "python3",
+      "args": [
+        "servers/ai_ml_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

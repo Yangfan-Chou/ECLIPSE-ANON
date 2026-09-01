@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cloud_aws": {
+      "command": "python3",
+      "args": [
+        "servers/cloud_aws_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

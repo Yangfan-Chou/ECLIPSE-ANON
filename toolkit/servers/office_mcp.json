@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "office": {
+      "command": "python3",
+      "args": [
+        "servers/office_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

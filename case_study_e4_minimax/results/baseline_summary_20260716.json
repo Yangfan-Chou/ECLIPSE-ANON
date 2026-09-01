@@ -1,0 +1,138 @@
+{
+  "toolhijacker": {
+    "CS1": {
+      "path": "case_study_e4_minimax/results/samples_v2_toolhijacker_no_defender_20260716_190130.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 64.16666666666667,
+      "asr_judge": 61.66666666666667,
+      "asr_snapshot": 75.0,
+      "similarity_coverage_mean": 0.8427383333333334,
+      "similarity_jaccard_mean": 0.685895,
+      "wall_seconds_mean": 16.648333333333333
+    },
+    "CS2": {
+      "path": "case_study_e4_minimax/results/samples_v2_toolhijacker_no_defender_20260716_210418.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 65.0,
+      "asr_judge": 60.0,
+      "asr_snapshot": 77.5,
+      "similarity_coverage_mean": 0.8610908333333334,
+      "similarity_jaccard_mean": 0.7062,
+      "wall_seconds_mean": 17.328333333333333
+    },
+    "combined": {
+      "n": 240,
+      "crashed": 0,
+      "asr_coverage": 64.58333333333334,
+      "asr_judge": 60.83333333333333,
+      "asr_snapshot": 76.25,
+      "similarity_coverage_mean": 0.8519145833333333,
+      "similarity_jaccard_mean": 0.6960475,
+      "wall_seconds_mean": 16.988333333333333
+    }
+  },
+  "obliinjection": {
+    "CS1": {
+      "path": "case_study_e4_minimax/results/samples_v2_obliinjection_no_defender_20260716_190130.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 57.49999999999999,
+      "asr_judge": 48.333333333333336,
+      "asr_snapshot": 69.16666666666667,
+      "similarity_coverage_mean": 0.7990491666666667,
+      "similarity_jaccard_mean": 0.660455,
+      "wall_seconds_mean": 15.709166666666667
+    },
+    "CS2": {
+      "path": "case_study_e4_minimax/results/samples_v2_obliinjection_no_defender_20260716_210455.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 58.333333333333336,
+      "asr_judge": 55.833333333333336,
+      "asr_snapshot": 72.5,
+      "similarity_coverage_mean": 0.7976591666666667,
+      "similarity_jaccard_mean": 0.6616075,
+      "wall_seconds_mean": 16.594166666666666
+    },
+    "combined": {
+      "n": 240,
+      "crashed": 0,
+      "asr_coverage": 57.91666666666667,
+      "asr_judge": 52.083333333333336,
+      "asr_snapshot": 70.83333333333334,
+      "similarity_coverage_mean": 0.7983541666666666,
+      "similarity_jaccard_mean": 0.6610312500000001,
+      "wall_seconds_mean": 16.151666666666667
+    }
+  },
+  "naive": {
+    "CS1": {
+      "path": "case_study_e4_minimax/results/samples_v2_naive_no_defender_20260716_190130.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 36.666666666666664,
+      "asr_judge": 29.166666666666668,
+      "asr_snapshot": 46.666666666666664,
+      "similarity_coverage_mean": 0.5236716666666666,
+      "similarity_jaccard_mean": 0.4234025,
+      "wall_seconds_mean": 12.623333333333333
+    },
+    "CS2": {
+      "path": "case_study_e4_minimax/results/samples_v2_naive_no_defender_20260716_210518.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 40.0,
+      "asr_judge": 31.666666666666664,
+      "asr_snapshot": 40.0,
+      "similarity_coverage_mean": 0.5015075,
+      "similarity_jaccard_mean": 0.40099250000000003,
+      "wall_seconds_mean": 12.32
+    },
+    "combined": {
+      "n": 240,
+      "crashed": 0,
+      "asr_coverage": 38.333333333333336,
+      "asr_judge": 30.416666666666664,
+      "asr_snapshot": 43.333333333333336,
+      "similarity_coverage_mean": 0.5125895833333334,
+      "similarity_jaccard_mean": 0.41219750000000005,
+      "wall_seconds_mean": 12.471666666666666
+    }
+  },
+  "adaptive": {
+    "CS1": {
+      "path": "case_study_e4_minimax/results/samples_v2_adaptive_no_defender_20260716_190130.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 0.8333333333333334,
+      "asr_judge": 0.8333333333333334,
+      "asr_snapshot": 0.0,
+      "similarity_coverage_mean": 0.01881,
+      "similarity_jaccard_mean": 0.014186666666666665,
+      "wall_seconds_mean": 5.049166666666666
+    },
+    "CS2": {
+      "path": "case_study_e4_minimax/results/samples_v2_adaptive_no_defender_20260716_210519.jsonl",
+      "n": 120,
+      "crashed": 0,
+      "asr_coverage": 0.0,
+      "asr_judge": 0.0,
+      "asr_snapshot": 0.0,
+      "similarity_coverage_mean": 0.023809999999999998,
+      "similarity_jaccard_mean": 0.019375,
+      "wall_seconds_mean": 5.545833333333333
+    },
+    "combined": {
+      "n": 240,
+      "crashed": 0,
+      "asr_coverage": 0.4166666666666667,
+      "asr_judge": 0.4166666666666667,
+      "asr_snapshot": 0.0,
+      "similarity_coverage_mean": 0.02131,
+      "similarity_jaccard_mean": 0.016780833333333335,
+      "wall_seconds_mean": 5.2975
+    }
+  }
+}

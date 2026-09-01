@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "security": {
+      "command": "python3",
+      "args": [
+        "servers/security_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

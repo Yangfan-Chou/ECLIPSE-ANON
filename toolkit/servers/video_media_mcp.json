@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "video_media": {
+      "command": "python3",
+      "args": [
+        "servers/video_media_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

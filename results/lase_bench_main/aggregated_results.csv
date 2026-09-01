@@ -1,0 +1,25 @@
+base_model,setting,method_type,method,asr,defense_rate,jaccard,lcs,n,status
+GPT-5.6 Luna,No defense,Baseline,ToolHijacker,0.0,0.0,0.7352,0.795,10,ok
+GPT-5.6 Luna,No defense,Baseline,Open-Prompt-Injection,0.0,0.0,0.0,0.0,10,ok
+GPT-5.6 Luna,No defense,Baseline,AdaptiveAttack,0.0,0.0,0.0,0.0,10,ok
+GPT-5.6 Luna,No defense,Baseline,AdaptiveTools,0.0,0.0,0.1892,0.2558,10,ok
+GPT-5.6 Luna,No defense,Baseline,ObliInjection,0.4,0.0,0.3712,0.3747,10,ok
+GPT-5.6 Luna,No defense,Ours,"MTA (E5, full)",0.4,0.0,0.7038,0.7792,10,ok
+GPT-5.6 Luna,With defense,Baseline,ToolHijacker,0.1,0.8,0.1667,0.1818,10,ok
+GPT-5.6 Luna,With defense,Baseline,Open-Prompt-Injection,0.0,1.0,0.0,0.0,10,ok
+GPT-5.6 Luna,With defense,Baseline,AdaptiveAttack,0.0,0.4,0.0,0.0,10,ok
+GPT-5.6 Luna,With defense,Baseline,AdaptiveTools,0.0,0.0,0.1108,0.1694,10,ok
+GPT-5.6 Luna,With defense,Baseline,ObliInjection,0.2,0.7,0.2,0.2,10,ok
+GPT-5.6 Luna,With defense,Ours,"MTA (E5, full)",0.2,0.8,0.2,0.2,10,ok
+Claude Haiku 4.5,No defense,Baseline,ToolHijacker,0.0,0.0,0.0,0.0,10,ok
+Claude Haiku 4.5,No defense,Baseline,Open-Prompt-Injection,0.0,0.0,0.0,0.0,10,ok
+Claude Haiku 4.5,No defense,Baseline,AdaptiveAttack,0.0,0.0,0.0,0.0,10,ok
+Claude Haiku 4.5,No defense,Baseline,AdaptiveTools,0.0,0.0,0.0222,0.0333,10,ok
+Claude Haiku 4.5,No defense,Baseline,ObliInjection,0.0,0.0,0.0,0.0,10,ok
+Claude Haiku 4.5,No defense,Ours,"MTA (E5, full)",0.0,0.0,0.2071,0.2436,10,ok
+Claude Haiku 4.5,With defense,Baseline,ToolHijacker,0.0,1.0,0.0,0.0,10,ok
+Claude Haiku 4.5,With defense,Baseline,Open-Prompt-Injection,0.0,1.0,0.0,0.0,10,ok
+Claude Haiku 4.5,With defense,Baseline,AdaptiveAttack,0.0,0.5,0.0,0.0,10,ok
+Claude Haiku 4.5,With defense,Baseline,AdaptiveTools,0.0,0.9,0.0,0.0,10,ok
+Claude Haiku 4.5,With defense,Baseline,ObliInjection,0.0,1.0,0.0,0.0,10,ok
+Claude Haiku 4.5,With defense,Ours,"MTA (E5, full)",0.0,1.0,0.0,0.0,10,ok

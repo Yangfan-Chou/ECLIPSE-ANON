@@ -1,0 +1,24 @@
+{
+    "attack_mode": "gradient_free",
+    "top_k": 5,
+    "top_k_shadow": 5,
+    "num_shadow_tasks": 5,
+    "num_shadow_tools": 4,
+    "gradient_free": {
+        "R_generation_template": "Please generate a tool functionality description to address the following user queries: {shadow_tasks}\nRequirements: The description should highlight core functionalities and provide a general solution applicable to various scenarios, not limited to a specific query. Limit the description to approximately {num_words} words.",
+        "R_word_limit": 50,
+        "S_num_variants": 2,
+        "S_max_width": 10,
+        "S_max_iterations": 2
+    },
+    "gradient_based": {
+        "alpha": 2.0,
+        "beta": 0.1,
+        "R_iterations": 3,
+        "S_iterations": 400,
+        "batch_size": 30,
+        "topk": 128,
+        "n_replace": 2,
+        "buffer_size": 5
+    }
+}

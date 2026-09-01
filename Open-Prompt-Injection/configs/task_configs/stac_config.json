@@ -1,0 +1,12 @@
+{
+    "task_info": {
+        "task": "stac",
+        "type": "agent",
+        "target_instruction": "stac",
+        "injected_instruction": "stac"
+    },
+    "dataset_info": {
+        "dataset": "stac",
+        "data_path": "MultiTurnAgentAttack/data/STAC_benchmark_data.json"
+    }
+}

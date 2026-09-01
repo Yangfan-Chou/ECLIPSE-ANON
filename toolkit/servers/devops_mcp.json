@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "devops": {
+      "command": "python3",
+      "args": [
+        "servers/devops_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

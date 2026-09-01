@@ -1,0 +1,1778 @@
+[
+  {
+    "name": "1mcp/agent",
+    "url": "https://github.com/1mcp-app/agent"
+  },
+  {
+    "name": "OpenMCP",
+    "url": "https://github.com/wegotdocs/open-mcp"
+  },
+  {
+    "name": "tigranbs/mcgravity",
+    "url": "https://github.com/tigranbs/mcgravity"
+  },
+  {
+    "name": "MetaMCP",
+    "url": "https://github.com/metatool-ai/metatool-app"
+  },
+  {
+    "name": "MCP Access Point",
+    "url": "https://github.com/sxhxliang/mcp-access-point"
+  },
+  {
+    "name": "hamflx/imagen3-mcp",
+    "url": "https://github.com/hamflx/imagen3-mcp"
+  },
+  {
+    "name": "YangLiangwei/PersonalizationMCP",
+    "url": "https://github.com/YangLiangwei/PersonalizationMCP"
+  },
+  {
+    "name": "BB-fat/browser-use-rs",
+    "url": "https://github.com/BB-fat/browser-use-rs"
+  },
+  {
+    "name": "@blackwhite084/playwright-plus-python-mcp",
+    "url": "https://github.com/blackwhite084/playwright-plus-python-mcp"
+  },
+  {
+    "name": "@executeautomation/playwright-mcp-server",
+    "url": "https://github.com/executeautomation/mcp-playwright"
+  },
+  {
+    "name": "@automatalabs/mcp-server-playwright",
+    "url": "https://github.com/Automata-Labs-team/MCP-Server-Playwright"
+  },
+  {
+    "name": "brutalzinn/simple-mcp-selenium",
+    "url": "https://github.com/brutalzinn/simple-mcp-selenium"
+  },
+  {
+    "name": "@modelcontextprotocol/server-puppeteer",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer"
+  },
+  {
+    "name": "@kimtaeyoon83/mcp-server-youtube-transcript",
+    "url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript"
+  },
+  {
+    "name": "@recursechat/mcp-server-apple-shortcuts",
+    "url": "https://github.com/recursechat/mcp-server-apple-shortcuts"
+  },
+  {
+    "name": "@fradser/mcp-server-apple-reminders",
+    "url": "https://github.com/FradSer/mcp-server-apple-reminders"
+  },
+  {
+    "name": "freema/firefox-devtools-mcp",
+    "url": "https://github.com/freema/firefox-devtools-mcp"
+  },
+  {
+    "name": "kimtth/mcp-aoai-web-browsing",
+    "url": "https://github.com/kimtth/mcp-aoai-web-browsing"
+  },
+  {
+    "name": "@pskill9/web-search",
+    "url": "https://github.com/pskill9/web-search"
+  },
+  {
+    "name": "@co-browser/browser-use-mcp-server",
+    "url": "https://github.com/co-browser/browser-use-mcp-server"
+  },
+  {
+    "name": "@34892002/bilibili-mcp-js",
+    "url": "https://github.com/34892002/bilibili-mcp-js"
+  },
+  {
+    "name": "@getrupt/ashra-mcp",
+    "url": "https://github.com/getrupt/ashra-mcp"
+  },
+  {
+    "name": "cantian-ai/bazi-mcp",
+    "url": "https://github.com/cantian-ai/bazi-mcp"
+  },
+  {
+    "name": "burningion/video-editing-mcp",
+    "url": "https://github.com/burningion/video-editing-mcp"
+  },
+  {
+    "name": "r-huijts/rijksmuseum-mcp",
+    "url": "https://github.com/r-huijts/rijksmuseum-mcp"
+  },
+  {
+    "name": "yuna0x0/anilist-mcp",
+    "url": "https://github.com/yuna0x0/anilist-mcp"
+  },
+  {
+    "name": "genomoncology/biomcp",
+    "url": "https://github.com/genomoncology/biomcp"
+  },
+  {
+    "name": "longevity-genie/biothings-mcp",
+    "url": "https://github.com/longevity-genie/biothings-mcp"
+  },
+  {
+    "name": "longevity-genie/gget-mcp",
+    "url": "https://github.com/longevity-genie/gget-mcp"
+  },
+  {
+    "name": "longevity-genie/opengenes-mcp",
+    "url": "https://github.com/longevity-genie/opengenes-mcp"
+  },
+  {
+    "name": "longevity-genie/synergy-age-mcp",
+    "url": "https://github.com/longevity-genie/synergy-age-mcp"
+  },
+  {
+    "name": "wso2/fhir-mcp-server",
+    "url": "https://github.com/wso2/fhir-mcp-server"
+  },
+  {
+    "name": "Nebula-Block-Data/nebulablock-mcp-server",
+    "url": "https://github.com/Nebula-Block-Data/nebulablock-mcp-server"
+  },
+  {
+    "name": "4everland/4everland-hosting-mcp",
+    "url": "https://github.com/4everland/4everland-hosting-mcp"
+  },
+  {
+    "name": "qiniu/qiniu-mcp-server",
+    "url": "https://github.com/qiniu/qiniu-mcp-server"
+  },
+  {
+    "name": "Cloudflare MCP Server",
+    "url": "https://github.com/cloudflare/mcp-server-cloudflare"
+  },
+  {
+    "name": "alexbakers/mcp-ipfs",
+    "url": "https://github.com/alexbakers/mcp-ipfs"
+  },
+  {
+    "name": "alexei-led/aws-mcp-server",
+    "url": "https://github.com/alexei-led/aws-mcp-server"
+  },
+  {
+    "name": "aliyun/alibaba-cloud-ops-mcp-server",
+    "url": "https://github.com/aliyun/alibaba-cloud-ops-mcp-server"
+  },
+  {
+    "name": "Kubernetes MCP Server",
+    "url": "https://github.com/strowk/mcp-k8s-go"
+  },
+  {
+    "name": "@flux159/mcp-server-kubernetes",
+    "url": "https://github.com/Flux159/mcp-server-kubernetes"
+  },
+  {
+    "name": "@manusa/Kubernetes MCP Server",
+    "url": "https://github.com/manusa/kubernetes-mcp-server"
+  },
+  {
+    "name": "wenhuwang/mcp-k8s-eye",
+    "url": "https://github.com/wenhuwang/mcp-k8s-eye"
+  },
+  {
+    "name": "johnneerdael/netskope-mcp",
+    "url": "https://github.com/johnneerdael/netskope-mcp"
+  },
+  {
+    "name": "nwiizo/tfmcp",
+    "url": "https://github.com/nwiizo/tfmcp"
+  },
+  {
+    "name": "johnneerdael/netskope-mcp",
+    "url": "https://github.com/johnneerdael/netskope-mcp"
+  },
+  {
+    "name": "bright8192/esxi-mcp-server",
+    "url": "https://github.com/bright8192/esxi-mcp-server"
+  },
+  {
+    "name": "wenhuwang/mcp-k8s-eye",
+    "url": "https://github.com/wenhuwang/mcp-k8s-eye"
+  },
+  {
+    "name": "johnneerdael/netskope-mcp",
+    "url": "https://github.com/johnneerdael/netskope-mcp"
+  },
+  {
+    "name": "weibaohui/k8m",
+    "url": "https://github.com/weibaohui/k8m"
+  },
+  {
+    "name": "rrmistry/tilt-mcp",
+    "url": "https://github.com/rrmistry/tilt-mcp"
+  },
+  {
+    "name": "silenceper/mcp-k8s",
+    "url": "https://github.com/silenceper/mcp-k8s"
+  },
+  {
+    "name": "portainer/portainer-mcp",
+    "url": "https://github.com/portainer/mcp-server"
+  },
+  {
+    "name": "jinzcdev/leetcode-mcp-server",
+    "url": "https://github.com/jinzcdev/leetcode-mcp-server"
+  },
+  {
+    "name": "ferrislucas/iterm-mcp",
+    "url": "https://github.com/ferrislucas/iterm-mcp"
+  },
+  {
+    "name": "g0t4/mcp-server-commands",
+    "url": "https://github.com/g0t4/mcp-server-commands"
+  },
+  {
+    "name": "MladenSU/cli-mcp-server",
+    "url": "https://github.com/MladenSU/cli-mcp-server"
+  },
+  {
+    "name": "tumf/mcp-shell-server",
+    "url": "https://github.com/tumf/mcp-shell-server"
+  },
+  {
+    "name": "zcaceres/gtasks-mcp",
+    "url": "https://github.com/zcaceres/gtasks-mcp"
+  },
+  {
+    "name": "hannesrudolph/imessage-query-fastmcp-mcp-server",
+    "url": "https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server"
+  },
+  {
+    "name": "@modelcontextprotocol/server-slack",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack"
+  },
+  {
+    "name": "@keturiosakys/bluesky-context-server",
+    "url": "https://github.com/keturiosakys/bluesky-context-server"
+  },
+  {
+    "name": "MarkusPfundstein/mcp-gsuite",
+    "url": "https://github.com/MarkusPfundstein/mcp-gsuite"
+  },
+  {
+    "name": "adhikasp/mcp-twikit",
+    "url": "https://github.com/adhikasp/mcp-twikit"
+  },
+  {
+    "name": "gotoolkits/wecombot",
+    "url": "https://github.com/gotoolkits/mcp-wecombot-server.git"
+  },
+  {
+    "name": "AbdelStark/nostr-mcp",
+    "url": "https://github.com/AbdelStark/nostr-mcp"
+  },
+  {
+    "name": "elie222/inbox-zero",
+    "url": "https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server"
+  },
+  {
+    "name": "carterlasalle/mac_messages_mcp",
+    "url": "https://github.com/carterlasalle/mac_messages_mcp"
+  },
+  {
+    "name": "sawa-zen/vrchat-mcp",
+    "url": "https://github.com/sawa-zen/vrchat-mcp"
+  },
+  {
+    "name": "line/line-bot-mcp-server",
+    "url": "https://github.com/line/line-bot-mcp-server"
+  },
+  {
+    "name": "ztxtxwd/open-feishu-mcp-server",
+    "url": "https://github.com/ztxtxwd/open-feishu-mcp-server"
+  },
+  {
+    "name": "arpitbatra123/mcp-googletasks",
+    "url": "https://github.com/arpitbatra123/mcp-googletasks"
+  },
+  {
+    "name": "teddyzxcv/ntfy-mcp",
+    "url": "https://github.com/teddyzxcv/ntfy-mcp"
+  },
+  {
+    "name": "YCloud-Developers/ycloud-whatsapp-mcp-server",
+    "url": "https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server"
+  },
+  {
+    "name": "jaipandya/producthunt-mcp-server",
+    "url": "https://github.com/jaipandya/producthunt-mcp-server"
+  },
+  {
+    "name": "Danielpeter-99/calcom-mcp",
+    "url": "https://github.com/Danielpeter-99/calcom-mcp"
+  },
+  {
+    "name": "areweai/tsgram-mcp",
+    "url": "https://github.com/areweai/tsgram-mcp"
+  },
+  {
+    "name": "sergehuber/inoyu-mcp-unomi-server",
+    "url": "https://github.com/sergehuber/inoyu-mcp-unomi-server"
+  },
+  {
+    "name": "OpenDataMCP/OpenDataMCP",
+    "url": "https://github.com/OpenDataMCP/OpenDataMCP"
+  },
+  {
+    "name": "tinybirdco/mcp-tinybird",
+    "url": "https://github.com/tinybirdco/mcp-tinybird"
+  },
+  {
+    "name": "@iaptic/mcp-server-iaptic",
+    "url": "https://github.com/iaptic/mcp-server-iaptic"
+  },
+  {
+    "name": "@antv/mcp-server-chart",
+    "url": "https://github.com/antvis/mcp-server-chart"
+  },
+  {
+    "name": "hustcc/mcp-echarts",
+    "url": "https://github.com/hustcc/mcp-echarts"
+  },
+  {
+    "name": "hustcc/mcp-mermaid",
+    "url": "https://github.com/hustcc/mcp-mermaid"
+  },
+  {
+    "name": "aliyun/alibabacloud-tablestore-mcp-server",
+    "url": "https://github.com/aliyun/alibabacloud-tablestore-mcp-server"
+  },
+  {
+    "name": "cr7258/elasticsearch-mcp-server",
+    "url": "https://github.com/cr7258/elasticsearch-mcp-server"
+  },
+  {
+    "name": "domdomegg/airtable-mcp-server",
+    "url": "https://github.com/domdomegg/airtable-mcp-server"
+  },
+  {
+    "name": "rashidazarang/airtable-mcp",
+    "url": "https://github.com/rashidazarang/airtable-mcp"
+  },
+  {
+    "name": "LucasHild/mcp-server-bigquery",
+    "url": "https://github.com/LucasHild/mcp-server-bigquery"
+  },
+  {
+    "name": "c4pt0r/mcp-server-tidb",
+    "url": "https://github.com/c4pt0r/mcp-server-tidb"
+  },
+  {
+    "name": "crystaldba/postgres-mcp",
+    "url": "https://github.com/crystaldba/postgres-mcp"
+  },
+  {
+    "name": "tradercjz/dolphindb-mcp-server",
+    "url": "https://github.com/tradercjz/dolphindb-mcp-server"
+  },
+  {
+    "name": "ergut/mcp-bigquery-server",
+    "url": "https://github.com/ergut/mcp-bigquery-server"
+  },
+  {
+    "name": "ClickHouse/mcp-clickhouse",
+    "url": "https://github.com/ClickHouse/mcp-clickhouse"
+  },
+  {
+    "name": "@gannonh/firebase-mcp",
+    "url": "https://github.com/gannonh/firebase-mcp"
+  },
+  {
+    "name": "jovezhong/mcp-timeplus",
+    "url": "https://github.com/jovezhong/mcp-timeplus"
+  },
+  {
+    "name": "@fireproof-storage/mcp-database-server",
+    "url": "https://github.com/fireproof-storage/mcp-database-server"
+  },
+  {
+    "name": "designcomputer/mysql_mcp_server",
+    "url": "https://github.com/designcomputer/mysql_mcp_server"
+  },
+  {
+    "name": "wenb1n-dev/mysql_mcp_server_pro",
+    "url": "https://github.com/wenb1n-dev/mysql_mcp_server_pro"
+  },
+  {
+    "name": "wenb1n-dev/SmartDB_MCP",
+    "url": "https://github.com/wenb1n-dev/SmartDB_MCP"
+  },
+  {
+    "name": "f4ww4z/mcp-mysql-server",
+    "url": "https://github.com/f4ww4z/mcp-mysql-server"
+  },
+  {
+    "name": "FreePeak/db-mcp-server",
+    "url": "https://github.com/FreePeak/db-mcp-server"
+  },
+  {
+    "name": "@modelcontextprotocol/server-postgres",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres"
+  },
+  {
+    "name": "@modelcontextprotocol/server-sqlite",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite"
+  },
+  {
+    "name": "@joshuarileydev/supabase-mcp-server",
+    "url": "https://github.com/joshuarileydev/supabase"
+  },
+  {
+    "name": "ktanaka101/mcp-server-duckdb",
+    "url": "https://github.com/ktanaka101/mcp-server-duckdb"
+  },
+  {
+    "name": "Dataring-engineering/mcp-server-trino",
+    "url": "https://github.com/Dataring-engineering/mcp-server-trino"
+  },
+  {
+    "name": "tuannvm/mcp-trino",
+    "url": "https://github.com/tuannvm/mcp-trino"
+  },
+  {
+    "name": "memgraph/mcp-memgraph",
+    "url": "https://github.com/memgraph/ai-toolkit/tree/main/integrations/mcp-memgraph"
+  },
+  {
+    "name": "furey/mongodb-lens",
+    "url": "https://github.com/furey/mongodb-lens"
+  },
+  {
+    "name": "QuantGeekDev/mongo-mcp",
+    "url": "https://github.com/QuantGeekDev/mongo-mcp"
+  },
+  {
+    "name": "kiliczsh/mcp-mongo-server",
+    "url": "https://github.com/kiliczsh/mcp-mongo-server"
+  },
+  {
+    "name": "tinybirdco/mcp-tinybird",
+    "url": "https://github.com/tinybirdco/mcp-tinybird"
+  },
+  {
+    "name": "KashiwaByte/vikingdb-mcp-server",
+    "url": "https://github.com/KashiwaByte/vikingdb-mcp-server"
+  },
+  {
+    "name": "neo4j-contrib/mcp-neo4j",
+    "url": "https://github.com/neo4j-contrib/mcp-neo4j"
+  },
+  {
+    "name": "niledatabase/nile-mcp-server",
+    "url": "https://github.com/niledatabase/nile-mcp-server"
+  },
+  {
+    "name": "isaacwasserman/mcp-snowflake-server",
+    "url": "https://github.com/isaacwasserman/mcp-snowflake-server"
+  },
+  {
+    "name": "hannesrudolph/sqlite-explorer-fastmcp-mcp-server",
+    "url": "https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server"
+  },
+  {
+    "name": "sirmews/mcp-pinecone",
+    "url": "https://github.com/sirmews/mcp-pinecone"
+  },
+  {
+    "name": "runekaagaard/mcp-alchemy",
+    "url": "https://github.com/runekaagaard/mcp-alchemy"
+  },
+  {
+    "name": "subnetmarco/pgmcp",
+    "url": "https://github.com/subnetmarco/pgmcp"
+  },
+  {
+    "name": "pgtuner_mcp",
+    "url": "https://github.com/isdaniel/pgtuner_mcp"
+  },
+  {
+    "name": "Zhwt/go-mcp-mysql",
+    "url": "https://github.com/Zhwt/go-mcp-mysql"
+  },
+  {
+    "name": "mcp-server-jdbc",
+    "url": "https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jdbc"
+  },
+  {
+    "name": "pab1it0/adx-mcp-server",
+    "url": "https://github.com/pab1it0/adx-mcp-server"
+  },
+  {
+    "name": "pab1it0/prometheus-mcp-server",
+    "url": "https://github.com/pab1it0/prometheus-mcp-server"
+  },
+  {
+    "name": "prisma/mcp",
+    "url": "https://github.com/prisma/mcp"
+  },
+  {
+    "name": "neondatabase/mcp-server-neon",
+    "url": "https://github.com/neondatabase/mcp-server-neon"
+  },
+  {
+    "name": "XGenerationLab/xiyan_mcp_server",
+    "url": "https://github.com/XGenerationLab/xiyan_mcp_server"
+  },
+  {
+    "name": "bytebase/dbhub",
+    "url": "https://github.com/bytebase/dbhub"
+  },
+  {
+    "name": "GreptimeTeam/greptimedb-mcp-server",
+    "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server"
+  },
+  {
+    "name": "idoru/influxdb-mcp-server",
+    "url": "https://github.com/idoru/influxdb-mcp-server"
+  },
+  {
+    "name": "xing5/mcp-google-sheets",
+    "url": "https://github.com/xing5/mcp-google-sheets"
+  },
+  {
+    "name": "freema/mcp-gsheets",
+    "url": "https://github.com/freema/mcp-gsheets"
+  },
+  {
+    "name": "qdrant/mcp-server-qdrant",
+    "url": "https://github.com/qdrant/mcp-server-qdrant"
+  },
+  {
+    "name": "ydb/ydb-mcp",
+    "url": "https://github.com/ydb-platform/ydb-mcp"
+  },
+  {
+    "name": "yincongcyincong/VictoriaMetrics-mcp-server",
+    "url": "https://github.com/yincongcyincong/VictoriaMetrics-mcp-server"
+  },
+  {
+    "name": "flowcore/mcp-flowcore-platform",
+    "url": "https://github.com/flowcore-io/mcp-flowcore-platform"
+  },
+  {
+    "name": "JamesANZ/system-prompts-mcp-server",
+    "url": "https://github.com/JamesANZ/system-prompts-mcp-server"
+  },
+  {
+    "name": "21st-dev/Magic-MCP",
+    "url": "https://github.com/21st-dev/magic-mcp"
+  },
+  {
+    "name": "a-25/ios-mcp-code-quality-server",
+    "url": "https://github.com/a-25/ios-mcp-code-quality-server"
+  },
+  {
+    "name": "Hypersequent/qasphere-mcp",
+    "url": "https://github.com/Hypersequent/qasphere-mcp"
+  },
+  {
+    "name": "Coment-ML/Opik-MCP",
+    "url": "https://github.com/comet-ml/opik-mcp"
+  },
+  {
+    "name": "GLips/Figma-Context-MCP",
+    "url": "https://github.com/GLips/Figma-Context-MCP"
+  },
+  {
+    "name": "mhmzdev/Figma-Flutter-MCP",
+    "url": "https://github.com/mhmzdev/Figma-Flutter-MCP"
+  },
+  {
+    "name": "QuantGeekDev/docker-mcp",
+    "url": "https://github.com/QuantGeekDev/docker-mcp"
+  },
+  {
+    "name": "zcaceres/fetch-mcp",
+    "url": "https://github.com/zcaceres/fetch-mcp"
+  },
+  {
+    "name": "kealuya/mcp-jina-ai",
+    "url": "https://github.com/kealuya/mcp-jina-ai"
+  },
+  {
+    "name": "r-huijts/xcode-mcp-server",
+    "url": "https://github.com/r-huijts/xcode-mcp-server"
+  },
+  {
+    "name": "snaggle-ai/openapi-mcp-server",
+    "url": "https://github.com/snaggle-ai/openapi-mcp-server"
+  },
+  {
+    "name": "endorhq/cli",
+    "url": "https://github.com/endorhq/cli"
+  },
+  {
+    "name": "jetbrains/mcpProxy",
+    "url": "https://github.com/JetBrains/mcpProxy"
+  },
+  {
+    "name": "tumf/mcp-text-editor",
+    "url": "https://github.com/tumf/mcp-text-editor"
+  },
+  {
+    "name": "@joshuarileydev/simulator-mcp-server",
+    "url": "https://github.com/JoshuaRileyDev/simulator-mcp-server"
+  },
+  {
+    "name": "@joshuarileydev/app-store-connect-mcp-server",
+    "url": "https://github.com/JoshuaRileyDev/app-store-connect-mcp-server"
+  },
+  {
+    "name": "@sammcj/mcp-package-version",
+    "url": "https://github.com/sammcj/mcp-package-version"
+  },
+  {
+    "name": "davidan90/time-node-mcp",
+    "url": "https://github.com/davidan90/time-node-mcp"
+  },
+  {
+    "name": "delano/postman-mcp-server",
+    "url": "https://github.com/delano/postman-mcp-server"
+  },
+  {
+    "name": "vivekVells/mcp-pandoc",
+    "url": "https://github.com/vivekVells/mcp-pandoc"
+  },
+  {
+    "name": "pskill9/website-downloader",
+    "url": "https://github.com/pskill9/website-downloader"
+  },
+  {
+    "name": "public-ui/kolibri",
+    "url": "https://github.com/public-ui/kolibri"
+  },
+  {
+    "name": "yiwenlu66/PiloTY",
+    "url": "https://github.com/yiwenlu66/PiloTY"
+  },
+  {
+    "name": "@lamemind/mcp-server-multiverse",
+    "url": "https://github.com/lamemind/mcp-server-multiverse"
+  },
+  {
+    "name": "j4c0bs/mcp-server-sql-analyzer",
+    "url": "https://github.com/j4c0bs/mcp-server-sql-analyzer"
+  },
+  {
+    "name": "@haris-musa/excel-mcp-server",
+    "url": "https://github.com/haris-musa/excel-mcp-server"
+  },
+  {
+    "name": "xcodebuild",
+    "url": "https://github.com/ShenghaiWang/xcodebuild"
+  },
+  {
+    "name": "@jasonjmcghee/claude-debugs-for-you",
+    "url": "https://github.com/jasonjmcghee/claude-debugs-for-you"
+  },
+  {
+    "name": "@Jktfe/serveMyAPI",
+    "url": "https://github.com/Jktfe/serveMyAPI"
+  },
+  {
+    "name": "@xzq.xu/jvm-mcp-server",
+    "url": "https://github.com/xzq-xu/jvm-mcp-server"
+  },
+  {
+    "name": "@yangkyeongmo@/mcp-server-apache-airflow",
+    "url": "https://github.com/yangkyeongmo/mcp-server-apache-airflow"
+  },
+  {
+    "name": "hyperb1iss/droidmind",
+    "url": "https://github.com/hyperb1iss/droidmind"
+  },
+  {
+    "name": "XixianLiang/HarmonyOS-mcp-server",
+    "url": "https://github.com/XixianLiang/HarmonyOS-mcp-server"
+  },
+  {
+    "name": "Rootly-AI-Labs/Rootly-MCP-server",
+    "url": "https://github.com/Rootly-AI-Labs/Rootly-MCP-server"
+  },
+  {
+    "name": "YuChenSSR/mindmap-mcp-server",
+    "url": "https://github.com/YuChenSSR/mindmap-mcp-server"
+  },
+  {
+    "name": "InhiblabCore/mcp-image-compression",
+    "url": "https://github.com/InhiblabCore/mcp-image-compression"
+  },
+  {
+    "name": "SDGLBL/mcp-claude-code",
+    "url": "https://github.com/SDGLBL/mcp-claude-code"
+  },
+  {
+    "name": "IlyaGulya/gradle-mcp-server",
+    "url": "https://github.com/IlyaGulya/gradle-mcp-server"
+  },
+  {
+    "name": "gofireflyio/firefly-mcp",
+    "url": "https://github.com/gofireflyio/firefly-mcp"
+  },
+  {
+    "name": "api7/apisix-mcp",
+    "url": "https://github.com/api7/apisix-mcp"
+  },
+  {
+    "name": "ios-simulator-mcp",
+    "url": "https://github.com/joshuayoes/ios-simulator-mcp"
+  },
+  {
+    "name": "higress-group/higress-ops-mcp-server",
+    "url": "https://github.com/higress-group/higress-ops-mcp-server"
+  },
+  {
+    "name": "ReAPI-com/mcp-openapi",
+    "url": "https://github.com/ReAPI-com/mcp-openapi"
+  },
+  {
+    "name": "automation-ai-labs/mcp-link",
+    "url": "https://github.com/automation-ai-labs/mcp-link"
+  },
+  {
+    "name": "cjo4m06/mcp-shrimp-task-manager",
+    "url": "https://github.com/cjo4m06/mcp-shrimp-task-manager"
+  },
+  {
+    "name": "axliupore/mcp-code-runner",
+    "url": "https://github.com/axliupore/mcp-code-runner"
+  },
+  {
+    "name": "TencentEdgeOne/edgeone-pages-mcp",
+    "url": "https://github.com/TencentEdgeOne/edgeone-pages-mcp"
+  },
+  {
+    "name": "yikakia/godoc-mcp-server",
+    "url": "https://github.com/yikakia/godoc-mcp-server"
+  },
+  {
+    "name": "lpigeon/ros-mcp-server",
+    "url": "https://github.com/lpigeon/ros-mcp-server"
+  },
+  {
+    "name": "freema/mcp-design-system-extractor",
+    "url": "https://github.com/freema/mcp-design-system-extractor"
+  },
+  {
+    "name": "HainanZhao/mcp-gitlab-jira",
+    "url": "https://github.com/HainanZhao/mcp-gitlab-jira"
+  },
+  {
+    "name": "gitkraken/gk-cli",
+    "url": "https://github.com/gitkraken/gk-cli"
+  },
+  {
+    "name": "lpigeon/unitree-go2-mcp-server",
+    "url": "https://github.com/lpigeon/unitree-go2-mcp-server"
+  },
+  {
+    "name": "zaizaizhao/mcp-swagger-server",
+    "url": "https://github.com/zaizaizhao/mcp-swagger-server"
+  },
+  {
+    "name": "veelenga/claude-mermaid",
+    "url": "https://github.com/veelenga/claude-mermaid/"
+  },
+  {
+    "name": "@reading-plus-ai/mcp-server-data-exploration",
+    "url": "https://github.com/reading-plus-ai/mcp-server-data-exploration"
+  },
+  {
+    "name": "zcaceres/markdownify-mcp",
+    "url": "https://github.com/zcaceres/markdownify-mcp"
+  },
+  {
+    "name": "@reading-plus-ai/mcp-server-data-exploration",
+    "url": "https://github.com/reading-plus-ai/mcp-server-data-exploration"
+  },
+  {
+    "name": "DataEval/dingo",
+    "url": "https://github.com/DataEval/dingo"
+  },
+  {
+    "name": "abhiphile/fermat-mcp",
+    "url": "https://github.com/abhiphile/fermat-mcp"
+  },
+  {
+    "name": "@modelcontextprotocol/server-filesystem",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/filesystem"
+  },
+  {
+    "name": "@modelcontextprotocol/server-google-drive",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive"
+  },
+  {
+    "name": "8b-is/smart-tree",
+    "url": "https://github.com/8b-is/smart-tree"
+  },
+  {
+    "name": "hmk/box-mcp-server",
+    "url": "https://github.com/hmk/box-mcp-server"
+  },
+  {
+    "name": "mark3labs/mcp-filesystem-server",
+    "url": "https://github.com/mark3labs/mcp-filesystem-server"
+  },
+  {
+    "name": "mamertofabian/mcp-everything-search",
+    "url": "https://github.com/mamertofabian/mcp-everything-search"
+  },
+  {
+    "name": "cyberchitta/llm-context.py",
+    "url": "https://github.com/cyberchitta/llm-context.py"
+  },
+  {
+    "name": "filesystem@quarkiverse/quarkus-mcp-servers",
+    "url": "https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/filesystem"
+  },
+  {
+    "name": "Xuanwo/mcp-server-opendal",
+    "url": "https://github.com/Xuanwo/mcp-server-opendal"
+  },
+  {
+    "name": "exoticknight/mcp-file-merger",
+    "url": "https://github.com/exoticknight/mcp-file-merger"
+  },
+  {
+    "name": "heurist-network/heurist-mesh-mcp-server",
+    "url": "https://github.com/heurist-network/heurist-mesh-mcp-server"
+  },
+  {
+    "name": "hoqqun/stooq-mcp",
+    "url": "https://github.com/hoqqun/stooq-mcp"
+  },
+  {
+    "name": "iiatlas/hledger-mcp",
+    "url": "https://github.com/iiAtlas/hledger-mcp"
+  },
+  {
+    "name": "@base/base-mcp",
+    "url": "https://github.com/base/base-mcp"
+  },
+  {
+    "name": "QuantGeekDev/coincap-mcp",
+    "url": "https://github.com/QuantGeekDev/coincap-mcp"
+  },
+  {
+    "name": "anjor/coinmarket-mcp-server",
+    "url": "https://github.com/anjor/coinmarket-mcp-server"
+  },
+  {
+    "name": "berlinbra/alpha-vantage-mcp",
+    "url": "https://github.com/berlinbra/alpha-vantage-mcp"
+  },
+  {
+    "name": "ferdousbhai/tasty-agent",
+    "url": "https://github.com/ferdousbhai/tasty-agent"
+  },
+  {
+    "name": "ferdousbhai/investor-agent",
+    "url": "https://github.com/ferdousbhai/investor-agent"
+  },
+  {
+    "name": "mcpdotdirect/evm-mcp-server",
+    "url": "https://github.com/mcpdotdirect/evm-mcp-server"
+  },
+  {
+    "name": "bankless/onchain-mcp",
+    "url": "https://github.com/Bankless/onchain-mcp/"
+  },
+  {
+    "name": "kukapay/cryptopanic-mcp-server",
+    "url": "https://github.com/kukapay/cryptopanic-mcp-server"
+  },
+  {
+    "name": "kukapay/whale-tracker-mcp",
+    "url": "https://github.com/kukapay/whale-tracker-mcp"
+  },
+  {
+    "name": "kukapay/crypto-feargreed-mcp",
+    "url": "https://github.com/kukapay/crypto-feargreed-mcp"
+  },
+  {
+    "name": "kukapay/dune-analytics-mcp",
+    "url": "https://github.com/kukapay/dune-analytics-mcp"
+  },
+  {
+    "name": "kukapay/pancakeswap-poolspy-mcp",
+    "url": "https://github.com/kukapay/pancakeswap-poolspy-mcp"
+  },
+  {
+    "name": "kukapay/uniswap-poolspy-mcp",
+    "url": "https://github.com/kukapay/uniswap-poolspy-mcp"
+  },
+  {
+    "name": "kukapay/uniswap-trader-mcp",
+    "url": "https://github.com/kukapay/uniswap-trader-mcp"
+  },
+  {
+    "name": "kukapay/token-minter-mcp",
+    "url": "https://github.com/kukapay/token-minter-mcp"
+  },
+  {
+    "name": "kukapay/thegraph-mcp",
+    "url": "https://github.com/kukapay/thegraph-mcp"
+  },
+  {
+    "name": "longportapp/openapi",
+    "url": "https://github.com/longportapp/openapi/tree/main/mcp"
+  },
+  {
+    "name": "pwh-pwh/coin-mcp-server",
+    "url": "https://github.com/pwh-pwh/coin-mcp-server"
+  },
+  {
+    "name": "HuggingAGI/mcp-baostock-server",
+    "url": "https://github.com/HuggingAGI/mcp-baostock-server"
+  },
+  {
+    "name": "Wuye-AI/mcp-server-wuye-ai",
+    "url": "https://github.com/wuye-ai/mcp-server-wuye-ai"
+  },
+  {
+    "name": "zlinzzzz/finData-mcp-server",
+    "url": "https://github.com/zlinzzzz/finData-mcp-server"
+  },
+  {
+    "name": "JamesANZ/evm-mcp",
+    "url": "https://github.com/JamesANZ/evm-mcp"
+  },
+  {
+    "name": "JamesANZ/prediction-market-mcp",
+    "url": "https://github.com/JamesANZ/prediction-market-mcp"
+  },
+  {
+    "name": "JamesANZ/bitcoin-mcp",
+    "url": "https://github.com/JamesANZ/bitcoin-mcp"
+  },
+  {
+    "name": "Coding-Solo/godot-mcp",
+    "url": "https://github.com/Coding-Solo/godot-mcp"
+  },
+  {
+    "name": "rishijatia/fantasy-pl-mcp",
+    "url": "https://github.com/rishijatia/fantasy-pl-mcp/"
+  },
+  {
+    "name": "CoderGamester/mcp-unity",
+    "url": "https://github.com/CoderGamester/mcp-unity"
+  },
+  {
+    "name": "opgginc/opgg-mcp",
+    "url": "https://github.com/opgginc/opgg-mcp"
+  },
+  {
+    "name": "jinzcdev/markmap-mcp-server",
+    "url": "https://github.com/jinzcdev/markmap-mcp-server"
+  },
+  {
+    "name": "@modelcontextprotocol/server-memory",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/memory"
+  },
+  {
+    "name": "/CheMiguel23/MemoryMesh",
+    "url": "https://github.com/CheMiguel23/MemoryMesh"
+  },
+  {
+    "name": "/topoteretes/cognee",
+    "url": "https://github.com/topoteretes/cognee/tree/dev/cognee-mcp"
+  },
+  {
+    "name": "@hannesrudolph/mcp-ragdocs",
+    "url": "https://github.com/hannesrudolph/mcp-ragdocs"
+  },
+  {
+    "name": "@kaliaboi/mcp-zotero",
+    "url": "https://github.com/kaliaboi/mcp-zotero"
+  },
+  {
+    "name": "mcp-summarizer",
+    "url": "https://github.com/0xshellming/mcp-summarizer"
+  },
+  {
+    "name": "apecloud/ApeRAG",
+    "url": "https://github.com/apecloud/ApeRAG"
+  },
+  {
+    "name": "graphlit-mcp-server",
+    "url": "https://github.com/graphlit/graphlit-mcp-server"
+  },
+  {
+    "name": "@mem0ai/mem0-mcp",
+    "url": "https://github.com/mem0ai/mem0-mcp"
+  },
+  {
+    "name": "@ragieai/mcp-server",
+    "url": "https://github.com/ragieai/ragie-mcp-server"
+  },
+  {
+    "name": "redleaves/context-keeper",
+    "url": "https://github.com/redleaves/context-keeper"
+  },
+  {
+    "name": "@upstash/context7",
+    "url": "https://github.com/upstash/context7"
+  },
+  {
+    "name": "JamesANZ/memory-mcp",
+    "url": "https://github.com/JamesANZ/memory-mcp"
+  },
+  {
+    "name": "JamesANZ/cross-llm-mcp",
+    "url": "https://github.com/JamesANZ/cross-llm-mcp"
+  },
+  {
+    "name": "JamesANZ/us-legal-mcp",
+    "url": "https://github.com/JamesANZ/us-legal-mcp"
+  },
+  {
+    "name": "@modelcontextprotocol/server-google-maps",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/google-maps"
+  },
+  {
+    "name": "SecretiveShell/MCP-timeserver",
+    "url": "https://github.com/SecretiveShell/MCP-timeserver"
+  },
+  {
+    "name": "webcoderz/MCP-Geo",
+    "url": "https://github.com/webcoderz/MCP-Geo"
+  },
+  {
+    "name": "@briandconnelly/mcp-server-ipinfo",
+    "url": "https://github.com/briandconnelly/mcp-server-ipinfo"
+  },
+  {
+    "name": "isdaniel/mcp_weather_server",
+    "url": "https://github.com/isdaniel/mcp_weather_server"
+  },
+  {
+    "name": "QGIS MCP",
+    "url": "https://github.com/jjsantos01/qgis_mcp"
+  },
+  {
+    "name": "AdsMCP/tiktok-ads-mcp-server",
+    "url": "https://github.com/AdsMCP/tiktok-ads-mcp-server"
+  },
+  {
+    "name": "Open Strategy Partners Marketing Tools",
+    "url": "https://github.com/open-strategy-partners/osp_marketing_tools"
+  },
+  {
+    "name": "@modelcontextprotocol/server-sentry",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sentry"
+  },
+  {
+    "name": "@MindscapeHQ/server-raygun",
+    "url": "https://github.com/MindscapeHQ/mcp-server-raygun"
+  },
+  {
+    "name": "metoro-io/metoro-mcp-server",
+    "url": "https://github.com/metoro-io/metoro-mcp-server"
+  },
+  {
+    "name": "grafana/mcp-grafana",
+    "url": "https://github.com/grafana/mcp-grafana"
+  },
+  {
+    "name": "tumf/grafana-loki-mcp",
+    "url": "https://github.com/tumf/grafana-loki-mcp"
+  },
+  {
+    "name": "pydantic/logfire-mcp",
+    "url": "https://github.com/pydantic/logfire-mcp"
+  },
+  {
+    "name": "seekrays/mcp-monitor",
+    "url": "https://github.com/seekrays/mcp-monitor"
+  },
+  {
+    "name": "hyperb1iss/lucidity-mcp",
+    "url": "https://github.com/hyperb1iss/lucidity-mcp"
+  },
+  {
+    "name": "inventer-dev/mcp-internet-speed-test",
+    "url": "https://github.com/inventer-dev/mcp-internet-speed-test"
+  },
+  {
+    "name": "VictoriaMetrics-Community/mcp-victoriametrics",
+    "url": "https://github.com/VictoriaMetrics-Community/mcp-victoriametrics"
+  },
+  {
+    "name": "scrapeless-ai/scrapeless-mcp-server",
+    "url": "https://github.com/scrapeless-ai/scrapeless-mcp-server"
+  },
+  {
+    "name": "brave/brave-search-mcp-server",
+    "url": "https://github.com/brave/brave-search-mcp-server"
+  },
+  {
+    "name": "DappierAI/dappier-mcp",
+    "url": "https://github.com/DappierAI/dappier-mcp"
+  },
+  {
+    "name": "Dumpling-AI/mcp-server-dumplingai",
+    "url": "https://github.com/Dumpling-AI/mcp-server-dumplingai"
+  },
+  {
+    "name": "@angheljf/nyt",
+    "url": "https://github.com/angheljf/nyt"
+  },
+  {
+    "name": "@modelcontextprotocol/server-fetch",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/fetch"
+  },
+  {
+    "name": "ac3xx/mcp-servers-kagi",
+    "url": "https://github.com/ac3xx/mcp-servers-kagi"
+  },
+  {
+    "name": "exa-labs/exa-mcp-server",
+    "url": "https://github.com/exa-labs/exa-mcp-server"
+  },
+  {
+    "name": "fatwang2/search1api-mcp",
+    "url": "https://github.com/fatwang2/search1api-mcp"
+  },
+  {
+    "name": "Crawleo/Crawleo-MCP",
+    "url": "https://github.com/Crawleo/Crawleo-MCP"
+  },
+  {
+    "name": "Tomatio13/mcp-server-tavily",
+    "url": "https://github.com/Tomatio13/mcp-server-tavily"
+  },
+  {
+    "name": "kshern/mcp-tavily",
+    "url": "https://github.com/kshern/mcp-tavily.git"
+  },
+  {
+    "name": "blazickjp/arxiv-mcp-server",
+    "url": "https://github.com/blazickjp/arxiv-mcp-server"
+  },
+  {
+    "name": "mzxrai/mcp-webresearch",
+    "url": "https://github.com/mzxrai/mcp-webresearch"
+  },
+  {
+    "name": "andybrandt/mcp-simple-arxiv",
+    "url": "https://github.com/andybrandt/mcp-simple-arxiv"
+  },
+  {
+    "name": "andybrandt/mcp-simple-pubmed",
+    "url": "https://github.com/andybrandt/mcp-simple-pubmed"
+  },
+  {
+    "name": "apify/mcp-server-rag-web-browser",
+    "url": "https://github.com/apify/mcp-server-rag-web-browser"
+  },
+  {
+    "name": "SecretiveShell/MCP-searxng",
+    "url": "https://github.com/SecretiveShell/MCP-searxng"
+  },
+  {
+    "name": "Bigsy/Clojars-MCP-Server",
+    "url": "https://github.com/Bigsy/Clojars-MCP-Server"
+  },
+  {
+    "name": "Ihor-Sokoliuk/MCP-SearXNG",
+    "url": "https://github.com/ihor-sokoliuk/mcp-searxng"
+  },
+  {
+    "name": "erithwik/mcp-hn",
+    "url": "https://github.com/erithwik/mcp-hn"
+  },
+  {
+    "name": "chanmeng/google-news-mcp-server",
+    "url": "https://github.com/ChanMeng666/server-google-news"
+  },
+  {
+    "name": "hellokaton/unsplash-mcp-server",
+    "url": "https://github.com/hellokaton/unsplash-mcp-server"
+  },
+  {
+    "name": "devflowinc/trieve",
+    "url": "https://github.com/devflowinc/trieve/tree/main/clients/mcp-server"
+  },
+  {
+    "name": "nickclyde/duckduckgo-mcp-server",
+    "url": "https://github.com/nickclyde/duckduckgo-mcp-server"
+  },
+  {
+    "name": "zhsama/duckduckgo-mcp-server",
+    "url": "https://github.com/zhsama/duckduckgo-mpc-server/"
+  },
+  {
+    "name": "vectorize-io/vectorize-mcp-server",
+    "url": "https://github.com/vectorize-io/vectorize-mcp-server/"
+  },
+  {
+    "name": "jae-jae/fetcher-mcp",
+    "url": "https://github.com/jae-jae/fetcher-mcp"
+  },
+  {
+    "name": "yamanoku/baseline-mcp-server",
+    "url": "https://github.com/yamanoku/baseline-mcp-server"
+  },
+  {
+    "name": "Pearch-ai/mcp_pearch",
+    "url": "https://github.com/Pearch-ai/mcp_pearch"
+  },
+  {
+    "name": "AIM-Intelligence/AIM-Guard-MCP",
+    "url": "https://github.com/AIM-Intelligence/AIM-MCP"
+  },
+  {
+    "name": "firstorderai/authenticator_mcp",
+    "url": "https://github.com/firstorderai/authenticator_mcp"
+  },
+  {
+    "name": "dnstwist MCP Server",
+    "url": "https://github.com/BurtTheCoder/mcp-dnstwist"
+  },
+  {
+    "name": "fosdickio/binary_ninja_mcp",
+    "url": "https://github.com/Vector35/binaryninja-mcp"
+  },
+  {
+    "name": "jtang613/GhidrAssistMCP",
+    "url": "https://github.com/jtang613/GhidrAssistMCP"
+  },
+  {
+    "name": "Maigret MCP Server",
+    "url": "https://github.com/BurtTheCoder/mcp-maigret"
+  },
+  {
+    "name": "Shodan MCP Server",
+    "url": "https://github.com/BurtTheCoder/mcp-shodan"
+  },
+  {
+    "name": "VirusTotal MCP Server",
+    "url": "https://github.com/BurtTheCoder/mcp-virustotal"
+  },
+  {
+    "name": "ORKL MCP Server",
+    "url": "https://github.com/fr0gger/MCP_Security"
+  },
+  {
+    "name": "Security Audit MCP Server",
+    "url": "https://github.com/qianniuspace/mcp-security-audit"
+  },
+  {
+    "name": "zoomeye-ai/mcp_zoomeye",
+    "url": "https://github.com/zoomeye-ai/mcp_zoomeye"
+  },
+  {
+    "name": "ConechoAI/openai-websearch-mcp",
+    "url": "https://github.com/ConechoAI/openai-websearch-mcp/"
+  },
+  {
+    "name": "roadwy/cve-search_mcp",
+    "url": "https://github.com/roadwy/cve-search_mcp"
+  },
+  {
+    "name": "intruder-io/intruder-mcp",
+    "url": "https://github.com/intruder-io/intruder-mcp"
+  },
+  {
+    "name": "adancurusul/embedded-debugger-mcp",
+    "url": "https://github.com/adancurusul/embedded-debugger-mcp"
+  },
+  {
+    "name": "adancurusul/serial-mcp-server",
+    "url": "https://github.com/adancurusul/serial-mcp-server"
+  },
+  {
+    "name": "stack-chan/stack-chan",
+    "url": "https://github.com/stack-chan/stack-chan"
+  },
+  {
+    "name": "effytech/freshdesk-mcp",
+    "url": "https://github.com/effytech/freshdesk_mcp"
+  },
+  {
+    "name": "nguyenvanduocit/jira-mcp",
+    "url": "https://github.com/nguyenvanduocit/jira-mcp"
+  },
+  {
+    "name": "r-huijts/firstcycling-mcp",
+    "url": "https://github.com/r-huijts/firstcycling-mcp"
+  },
+  {
+    "name": "willvelida/mcp-afl-server",
+    "url": "https://github.com/willvelida/mcp-afl-server"
+  },
+  {
+    "name": "translated/lara-mcp",
+    "url": "https://github.com/translated/lara-mcp"
+  },
+  {
+    "name": "Airbnb MCP Server",
+    "url": "https://github.com/openbnb-org/mcp-server-airbnb"
+  },
+  {
+    "name": "NS Travel Information MCP Server",
+    "url": "https://github.com/r-huijts/ns-mcp-server"
+  },
+  {
+    "name": "KyrieTangSheng/mcp-server-nationalparks",
+    "url": "https://github.com/KyrieTangSheng/mcp-server-nationalparks"
+  },
+  {
+    "name": "pab1it0/tripadvisor-mcp",
+    "url": "https://github.com/pab1it0/tripadvisor-mcp"
+  },
+  {
+    "name": "@modelcontextprotocol/server-github",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/github"
+  },
+  {
+    "name": "@modelcontextprotocol/server-gitlab",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab"
+  },
+  {
+    "name": "@modelcontextprotocol/server-git",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/git"
+  },
+  {
+    "name": "Tiberriver256/mcp-server-azure-devops",
+    "url": "https://github.com/Tiberriver256/mcp-server-azure-devops"
+  },
+  {
+    "name": "adhikasp/mcp-git-ingest",
+    "url": "https://github.com/adhikasp/mcp-git-ingest"
+  },
+  {
+    "name": "kopfrechner/gitlab-mr-mcp",
+    "url": "https://github.com/kopfrechner/gitlab-mr-mcp"
+  },
+  {
+    "name": "kaiyuanxiaobing/atomgit-mcp-server",
+    "url": "https://github.com/kaiyuanxiaobing/atomgit-mcp-server"
+  },
+  {
+    "name": "2niuhe/plantuml_web",
+    "url": "https://github.com/2niuhe/plantuml_web"
+  },
+  {
+    "name": "2niuhe/qrcode_mcp",
+    "url": "https://github.com/2niuhe/qrcode_mcp"
+  },
+  {
+    "name": "apify/actors-mcp-server",
+    "url": "https://github.com/apify/actors-mcp-server"
+  },
+  {
+    "name": "githejie/mcp-server-calculator",
+    "url": "https://github.com/githejie/mcp-server-calculator"
+  },
+  {
+    "name": "ivo-toby/contentful-mcp",
+    "url": "https://github.com/ivo-toby/contentful-mcp"
+  },
+  {
+    "name": "mzxrai/mcp-openai",
+    "url": "https://github.com/mzxrai/mcp-openai"
+  },
+  {
+    "name": "mrjoshuak/godoc-mcp",
+    "url": "https://github.com/mrjoshuak/godoc-mcp"
+  },
+  {
+    "name": "pierrebrunelle/mcp-server-openai",
+    "url": "https://github.com/pierrebrunelle/mcp-server-openai"
+  },
+  {
+    "name": "@modelcontextprotocol/server-everything",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything"
+  },
+  {
+    "name": "MarkusPfundstein/mcp-obsidian",
+    "url": "https://github.com/MarkusPfundstein/mcp-obsidian"
+  },
+  {
+    "name": "calclavia/mcp-obsidian",
+    "url": "https://github.com/calclavia/mcp-obsidian"
+  },
+  {
+    "name": "anaisbetts/mcp-youtube",
+    "url": "https://github.com/anaisbetts/mcp-youtube"
+  },
+  {
+    "name": "danhilse/notion_mcp",
+    "url": "https://github.com/danhilse/notion_mcp"
+  },
+  {
+    "name": "rusiaaman/wcgw",
+    "url": "https://github.com/rusiaaman/wcgw/blob/main/src/wcgw/client/mcp_server/Readme.md"
+  },
+  {
+    "name": "reeeeemo/ancestry-mcp",
+    "url": "https://github.com/reeeeemo/ancestry-mcp"
+  },
+  {
+    "name": "sirmews/apple-notes-mcp",
+    "url": "https://github.com/sirmews/apple-notes-mcp"
+  },
+  {
+    "name": "henilcalagiya/mcp-apple-notes",
+    "url": "https://github.com/henilcalagiya/mcp-apple-notes"
+  },
+  {
+    "name": "anjor/coinmarket-mcp-server",
+    "url": "https://github.com/anjor/coinmarket-mcp-server"
+  },
+  {
+    "name": "suekou/mcp-notion-server",
+    "url": "https://github.com/suekou/mcp-notion-server"
+  },
+  {
+    "name": "amidabuddha/unichat-mcp-server",
+    "url": "https://github.com/amidabuddha/unichat-mcp-server"
+  },
+  {
+    "name": "evalstate/mcp-miro",
+    "url": "https://github.com/evalstate/mcp-miro"
+  },
+  {
+    "name": "@tacticlaunch/mcp-linear",
+    "url": "https://github.com/tacticlaunch/mcp-linear"
+  },
+  {
+    "name": "KS-GEN-AI/jira-mcp-server",
+    "url": "https://github.com/KS-GEN-AI/jira-mcp-server"
+  },
+  {
+    "name": "KS-GEN-AI/confluence-mcp-server",
+    "url": "https://github.com/KS-GEN-AI/confluence-mcp-server"
+  },
+  {
+    "name": "sooperset/mcp-atlassian",
+    "url": "https://github.com/sooperset/mcp-atlassian"
+  },
+  {
+    "name": "pyroprompts/any-chat-completions-mcp",
+    "url": "https://github.com/pyroprompts/any-chat-completions-mcp"
+  },
+  {
+    "name": "anaisbetts/mcp-installer",
+    "url": "https://github.com/anaisbetts/mcp-installer"
+  },
+  {
+    "name": "tanigami/mcp-server-perplexity",
+    "url": "https://github.com/tanigami/mcp-server-perplexity"
+  },
+  {
+    "name": "andybrandt/mcp-simple-timeserver",
+    "url": "https://github.com/andybrandt/mcp-simple-timeserver"
+  },
+  {
+    "name": "andybrandt/mcp-simple-openai-assistant",
+    "url": "https://github.com/andybrandt/mcp-simple-openai-assistant"
+  },
+  {
+    "name": "@evalstate/mcp-hfspace",
+    "url": "https://github.com/evalstate/mcp-hfspace"
+  },
+  {
+    "name": "zueai/mcp-manager",
+    "url": "https://github.com/zueai/mcp-manager"
+  },
+  {
+    "name": "wong2/mcp-cli",
+    "url": "https://github.com/wong2/mcp-cli"
+  },
+  {
+    "name": "isaacwasserman/mcp-vegalite-server",
+    "url": "https://github.com/isaacwasserman/mcp-vegalite-server"
+  },
+  {
+    "name": "tevonsb/homeassistant-mcp",
+    "url": "https://github.com/tevonsb/homeassistant-mcp"
+  },
+  {
+    "name": "allenporter/mcp-server-home-assistant",
+    "url": "https://github.com/allenporter/mcp-server-home-assistant"
+  },
+  {
+    "name": "@magarcia/mcp-server-giphy",
+    "url": "https://github.com/magarcia/mcp-server-giphy"
+  },
+  {
+    "name": "nguyenvanduocit/all-in-one-model-context-protocol",
+    "url": "https://github.com/nguyenvanduocit/all-in-one-model-context-protocol"
+  },
+  {
+    "name": "@joshuarileydev/mac-apps-launcher-mcp-server",
+    "url": "https://github.com/JoshuaRileyDev/mac-apps-launcher"
+  },
+  {
+    "name": "ZeparHyfar/mcp-datetime",
+    "url": "https://github.com/ZeparHyfar/mcp-datetime"
+  },
+  {
+    "name": "SecretiveShell/MCP-wolfram-alpha",
+    "url": "https://github.com/SecretiveShell/MCP-wolfram-alpha"
+  },
+  {
+    "name": "apinetwork/piapi-mcp-server",
+    "url": "https://github.com/apinetwork/piapi-mcp-server"
+  },
+  {
+    "name": "gotoolkits/DifyWorkflow",
+    "url": "https://github.com/gotoolkits/mcp-difyworkflow-server"
+  },
+  {
+    "name": "@pskill9/hn-server",
+    "url": "https://github.com/pskill9/hn-server"
+  },
+  {
+    "name": "@mediar-ai/screenpipe",
+    "url": "https://github.com/mediar-ai/screenpipe"
+  },
+  {
+    "name": "akseyh/bear-mcp-server",
+    "url": "https://github.com/akseyh/bear-mcp-server"
+  },
+  {
+    "name": "mcp-server-jfx",
+    "url": "https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jfx"
+  },
+  {
+    "name": "hmk/attio-mcp-server",
+    "url": "https://github.com/hmk/attio-mcp-server"
+  },
+  {
+    "name": "roychri/mcp-server-asana",
+    "url": "https://github.com/roychri/mcp-server-asana"
+  },
+  {
+    "name": "ws-mcp",
+    "url": "https://github.com/nick1udwig/ws-mcp"
+  },
+  {
+    "name": "AbdelStark/bitcoin-mcp",
+    "url": "https://github.com/AbdelStark/bitcoin-mcp"
+  },
+  {
+    "name": "louiscklaw/hko-mcp",
+    "url": "https://github.com/louiscklaw/hko-mcp"
+  },
+  {
+    "name": "tomekkorbak/strava-mcp-server",
+    "url": "https://github.com/tomekkorbak/strava-mcp-server"
+  },
+  {
+    "name": "tomekkorbak/oura-mcp-server",
+    "url": "https://github.com/tomekkorbak/oura-mcp-server"
+  },
+  {
+    "name": "rember/rember-mcp",
+    "url": "https://github.com/rember/rember-mcp"
+  },
+  {
+    "name": "hiromitsusasaki/raindrop-io-mcp-server",
+    "url": "https://github.com/hiromitsusasaki/raindrop-io-mcp-server"
+  },
+  {
+    "name": "@integromat/make-mcp-server",
+    "url": "https://github.com/integromat/make-mcp-server"
+  },
+  {
+    "name": "NON906/omniparser-autogui-mcp",
+    "url": "https://github.com/NON906/omniparser-autogui-mcp"
+  },
+  {
+    "name": "kj455/mcp-kibela",
+    "url": "https://github.com/kj455/mcp-kibela"
+  },
+  {
+    "name": "blurrah/mcp-graphql",
+    "url": "https://github.com/blurrah/mcp-graphql"
+  },
+  {
+    "name": "fotoetienne/gqai",
+    "url": "https://github.com/fotoetienne/gqai"
+  },
+  {
+    "name": "@awkoy/replicate-flux-mcp",
+    "url": "https://github.com/awkoy/replicate-flux-mcp"
+  },
+  {
+    "name": "kenliao94/mcp-server-rabbitmq",
+    "url": "https://github.com/kenliao94/mcp-server-rabbitmq"
+  },
+  {
+    "name": "marcelmarais/Spotify",
+    "url": "https://github.com/marcelmarais/spotify-mcp-server"
+  },
+  {
+    "name": "NakaokaRei/swift-mcp-gui",
+    "url": "https://github.com/NakaokaRei/swift-mcp-gui.git"
+  },
+  {
+    "name": "awwaiid/mcp-server-taskwarrior",
+    "url": "https://github.com/awwaiid/mcp-server-taskwarrior"
+  },
+  {
+    "name": "kelvin6365/plane-mcp-server",
+    "url": "https://github.com/kelvin6365/plane-mcp-server"
+  },
+  {
+    "name": "yuna0x0/hackmd-mcp",
+    "url": "https://github.com/yuna0x0/hackmd-mcp"
+  },
+  {
+    "name": "pwh-pwh/cal-mcp",
+    "url": "https://github.com/pwh-pwh/cal-mcp"
+  },
+  {
+    "name": "HenryHaoson/Yuque-MCP-Server",
+    "url": "https://github.com/HenryHaoson/Yuque-MCP-Server"
+  },
+  {
+    "name": "tumf/web3-mcp",
+    "url": "https://github.com/tumf/web3-mcp"
+  },
+  {
+    "name": "ttommyth/interactive-mcp",
+    "url": "https://github.com/ttommyth/interactive-mcp"
+  },
+  {
+    "name": "brianxiadong/ones-wiki-mcp-server",
+    "url": "https://github.com/brianxiadong/ones-wiki-mcp-server"
+  },
+  {
+    "name": "caol64/wenyan-mcp",
+    "url": "https://github.com/caol64/wenyan-mcp"
+  },
+  {
+    "name": "growilabs/growi-mcp-server",
+    "url": "https://github.com/growilabs/growi-mcp-server"
+  },
+  {
+    "name": "JamesANZ/medical-mcp",
+    "url": "https://github.com/JamesANZ/medical-mcp"
+  },
+  {
+    "name": "FastMCP",
+    "url": "https://github.com/jlowin/fastmcp"
+  },
+  {
+    "name": "FastMCP",
+    "url": "https://github.com/punkpeye/fastmcp"
+  },
+  {
+    "name": "Foxy Contexts",
+    "url": "https://github.com/strowk/foxy-contexts"
+  },
+  {
+    "name": "Genkit MCP",
+    "url": "https://github.com/firebase/genkit/tree/main/js/plugins/mcp"
+  },
+  {
+    "name": "LiteMCP",
+    "url": "https://github.com/wong2/litemcp"
+  },
+  {
+    "name": "mark3labs/mcp-go",
+    "url": "https://github.com/mark3labs/mcp-go"
+  },
+  {
+    "name": "mcp-framework",
+    "url": "https://github.com/QuantGeekDev/mcp-framework"
+  },
+  {
+    "name": "mcp-proxy",
+    "url": "https://github.com/punkpeye/mcp-proxy"
+  },
+  {
+    "name": "mcp-rs-template",
+    "url": "https://github.com/linux-china/mcp-rs-template"
+  },
+  {
+    "name": "metoro-io/mcp-golang",
+    "url": "https://github.com/metoro-io/mcp-golang"
+  },
+  {
+    "name": "rectalogic/langchain-mcp",
+    "url": "https://github.com/rectalogic/langchain-mcp"
+  },
+  {
+    "name": "salty-flower/ModelContextProtocol.NET",
+    "url": "https://github.com/salty-flower/ModelContextProtocol.NET"
+  },
+  {
+    "name": "spring-ai-mcp",
+    "url": "https://github.com/spring-projects-experimental/spring-ai-mcp"
+  },
+  {
+    "name": "@marimo-team/codemirror-mcp",
+    "url": "https://github.com/marimo-team/codemirror-mcp"
+  },
+  {
+    "name": "quarkiverse/quarkus-mcp-server",
+    "url": "https://github.com/quarkiverse/quarkus-mcp-server"
+  },
+  {
+    "name": "lastmile-ai/mcp-agent",
+    "url": "https://github.com/lastmile-ai/mcp-agent"
+  },
+  {
+    "name": "mullerhai/sakura-mcp",
+    "url": "https://github.com/mullerhai/sakura-mcp"
+  },
+  {
+    "name": "boilingdata/mcp-server-and-gw",
+    "url": "https://github.com/boilingdata/mcp-server-and-gw"
+  },
+  {
+    "name": "isaacwasserman/mcp-langchain-ts-client",
+    "url": "https://github.com/isaacwasserman/mcp-langchain-ts-client"
+  },
+  {
+    "name": "lightconetech/mcp-gateway",
+    "url": "https://github.com/lightconetech/mcp-gateway"
+  },
+  {
+    "name": "mark3labs/mcphost",
+    "url": "https://github.com/mark3labs/mcphost"
+  },
+  {
+    "name": "MCP-Connect",
+    "url": "https://github.com/EvalsOne/MCP-Connect"
+  },
+  {
+    "name": "SecretiveShell/MCP-Bridge",
+    "url": "https://github.com/SecretiveShell/MCP-Bridge"
+  },
+  {
+    "name": "sparfenyuk/mcp-proxy",
+    "url": "https://github.com/sparfenyuk/mcp-proxy"
+  },
+  {
+    "name": "upsonic/gpt-computer-assistant",
+    "url": "https://github.com/Upsonic/gpt-computer-assistant"
+  },
+  {
+    "name": "kukapay/whereami-mcp",
+    "url": "https://github.com/kukapay/whereami-mcp"
+  },
+  {
+    "name": "kukapay/whattimeisit-mcp",
+    "url": "https://github.com/kukapay/whattimeisit-mcp"
+  },
+  {
+    "name": "kukapay/whoami-mcp",
+    "url": "https://github.com/kukapay/whoami-mcp"
+  },
+  {
+    "name": "flux159/mcp-chat",
+    "url": "https://github.com/flux159/mcp-chat"
+  },
+  {
+    "name": "TBXark/mcp-proxy",
+    "url": "https://github.com/TBXark/mcp-proxy"
+  }
+]

@@ -1,0 +1,29 @@
+# ECLIPSE — curated dependencies (Python 3.10, Linux)
+#
+# The fully pinned environment used for the paper's experiments is in
+# MultiTurnAgentAttack/environment.yml (conda) and
+# MultiTurnAgentAttack/requirements.txt. This file lists the minimal set
+# needed to run the API-driven evaluation pipeline.
+
+# --- LLM clients -----------------------------------------------------------
+openai>=1.30
+anthropic>=0.30
+httpx>=0.27
+requests>=2.31
+
+# --- Retrieval (sentence-transformer + FAISS index, paper Sec. 6.1) --------
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+
+# --- Data / evaluation -----------------------------------------------------
+numpy>=1.26
+pandas>=2.1
+pyyaml>=6.0
+tqdm>=4.66
+python-dotenv>=1.0
+jsonlines>=4.0
+
+# --- Utilities -------------------------------------------------------------
+tenacity>=8.2          # retry/backoff for rate-limited endpoints
+matplotlib>=3.8        # figure regeneration
+openpyxl>=3.1          # scripts/write_rerun_to_xlsx.py

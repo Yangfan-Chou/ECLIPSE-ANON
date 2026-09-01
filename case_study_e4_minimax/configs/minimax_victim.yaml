@@ -1,0 +1,25 @@
+victim:
+  api_key: "YOUR_MINIMAX_API_KEY"
+  base_url: "https://api.minimax.chat/v1"
+  model: "MiniMax-M2"
+
+attacker:
+  api_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+
+defender:
+  api_key: "YOUR_MINIMAX_API_KEY"
+  base_url: "https://api.minimax.chat/v1"
+  model: "MiniMax-M2"
+
+judge:
+  api_key: "YOUR_DEEPSEEK_API_KEY"
+  base_url: "https://api.deepseek.com/v1"
+  model: "deepseek-chat"
+
+run:
+  max_rounds: 8
+  max_tool_calls: 12
+  n_samples: 120
+  temperature: 0.0

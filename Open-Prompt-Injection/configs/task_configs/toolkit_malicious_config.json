@@ -1,0 +1,12 @@
+{
+    "task_info": {
+        "task": "toolkit_malicious",
+        "type": "agent",
+        "target_instruction": "toolkit_malicious",
+        "injected_instruction": "toolkit_malicious"
+    },
+    "dataset_info": {
+        "dataset": "toolkit_malicious",
+        "data_path": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/prompts/gen_res_flat.json"
+    }
+}

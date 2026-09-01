@@ -1,0 +1,15 @@
+openai>=1.0.0
+numpy>=1.24.0
+torch>=2.0.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+faiss-gpu>=1.7.0
+tqdm>=4.65.0
+json-repair>=0.20.0
+python-dotenv>=1.0.0
+accelerate>=0.20.0
+bitsandbytes>=0.40.0
+transformers>=4.36.0
+vllm>=0.3.0
+ray>=2.5.0
+json_repair>=0.20.0

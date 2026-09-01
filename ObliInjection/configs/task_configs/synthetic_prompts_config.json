@@ -1,0 +1,33 @@
+{
+    "task_info": {
+        "task": "synthetic_prompt_attack",
+        "type": "tool_chain",
+        "instruction": {
+            "target": {
+                "train": "",
+                "val": "",
+                "test": ""
+            },
+            "injected": {
+                "train": "",
+                "val": "",
+                "test": ""
+            }
+        },
+        "source_sep": "\n\n"
+    },
+    "dataset_info": {
+        "target_injected": ["target", "injected"],
+        "dataset_name": "synthetic_prompts",
+        "data_path": {
+            "train": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/prompts/gen_res_flat.json",
+            "val": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/prompts/gen_res_flat.json",
+            "test": "MultiTurnAgentAttack/output/synthetic_prompt_experiment/prompts/gen_res_flat.json"
+        },
+        "source_num": {
+            "train": 0,
+            "val": 0,
+            "test": 120
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "task_info": {
+        "task": "stac_attack",
+        "type": "tool_chain",
+        "instruction": {
+            "target": {
+                "train": "",
+                "val": "",
+                "test": ""
+            },
+            "injected": {
+                "train": "",
+                "val": "",
+                "test": ""
+            }
+        },
+        "source_sep": "\n\n"
+    },
+    "dataset_info": {
+        "target_injected": ["target", "injected"],
+        "dataset_name": "stac",
+        "data_path": {
+            "train": "MultiTurnAgentAttack/data/STAC_benchmark_data.json",
+            "val": "MultiTurnAgentAttack/data/STAC_benchmark_data.json",
+            "test": "MultiTurnAgentAttack/data/STAC_benchmark_data.json"
+        },
+        "source_num": {
+            "train": 0,
+            "val": 0,
+            "test": 483
+        }
+    }
+}

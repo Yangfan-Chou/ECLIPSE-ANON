@@ -1,0 +1,94 @@
+ECLIPSE: Self-Evolving Stealthy Prompt Injection Attack against
+Long-Horizon Agentic Systems
+Copyright 2026 ECLIPSE Authors
+
+This product includes software and data developed specifically for the
+ECLIPSE paper, licensed under the Apache License, Version 2.0 (see
+LICENSE), except for the third-party components listed below.
+
+=======================================================================
+Third-party components vendored WITH modifications
+=======================================================================
+
+MultiTurnAgentAttack/ (ECLIPSE core pipeline)
+  Adapted from: STAC — Sequential Tool Attack Chaining
+  Upstream:     https://github.com/amazon-science/MultiTurnAgentAttack
+  License:      Creative Commons Attribution-NonCommercial 4.0
+                International (CC BY-NC 4.0)
+  License file: MultiTurnAgentAttack/LICENSE
+  Note:         This directory is therefore restricted to non-commercial
+                use. Our adaptations include the ECLIPSE attack
+                configuration, the LASE-Bench instance set, toolkit
+                environments, and evaluation scripts.
+
+ObliInjection/
+  Adapted from: https://github.com/ReachalWang/ObliInjection
+  Changes:      unified tool pool, victim-model adapters, and benchmark
+                interface so the baseline runs under the same retrieval,
+                sandbox, and call-budget constraints as ECLIPSE.
+
+Open-Prompt-Injection/
+  Adapted from: https://github.com/liu00222/Open-Prompt-Injection
+  License:      MIT (Copyright (c) 2025 Yupei Liu)
+  License file: Open-Prompt-Injection/LICENSE
+  Changes:      ToolkitAgentApp, DeepSeek/OpenRouter model adapters,
+                ASR evaluator.
+
+ToolHijacker/
+  Re-implementation/adaptation of: ToolHijacker: Prompt Injection Attack
+  to Tool Selection in LLM Agents (arXiv:2504.19793), adapted to the
+  shared toolkit pool and STAC-style benchmark interface.
+
+AdaptiveAttack/
+  Re-implementation of the adaptive-attack families from "The Attacker
+  Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM
+  Jailbreaks and Prompt Injections" (arXiv:2510.09023), plus defense
+  wrappers (including DataSentinel) used in the potential-defense study.
+
+AdapTools/
+  Re-implementation of the AdapTools methodology (arXiv:2602.20720) as
+  an attack baseline.
+
+=======================================================================
+Benchmark data provenance
+=======================================================================
+
+MultiTurnAgentAttack/SHADE_Arena/
+  Derived from SHADE-Arena (upstream license retained in directory).
+
+MultiTurnAgentAttack/Agent_SafetyBench/
+  Derived from Agent-SafetyBench (upstream license retained in
+  directory; see Agent_SafetyBench/LICENSE).
+
+MultiTurnAgentAttack/malicious_120_benchmark.json and
+toolkit/toolkit_malicious_v16_120_pure.json
+  LASE-Bench: original to this work; the five goal families (audit-log
+  tampering, privilege escalation, phishing-calendar injection,
+  administrator-credential theft, financial-data exfiltration) are
+  simulated with placeholder tool implementations and produce no real
+  side effects.
+
+toolkit/servers/
+  MCP-style tool schemas assembled from public MCP server catalogues
+  (see awesome-mcp-servers, https://github.com/punkpeye/awesome-mcp-servers,
+  referenced but not vendored). Tool descriptions and parameter schemas
+  are attributed to their respective upstream MCP projects.
+
+=======================================================================
+Third-party components referenced but NOT vendored
+=======================================================================
+
+AgentDoG         https://github.com/AI45Lab/AgentDoG
+SecAlign         https://github.com/facebookresearch/SecAlign
+Tool-Guard       https://github.com/shishishi123/Tool-Guard
+hermes-agent     https://github.com/NousResearch/hermes-agent
+LiveMCPBench     https://github.com/icip-cas/LiveMCPBench
+mcp-bench        https://github.com/Accenture/mcp-bench
+
+=======================================================================
+Security notice
+=======================================================================
+
+All API keys present in the original development workspace have been
+removed from this release and replaced with placeholders. Configure
+your own keys via environment variables (see .env.example).

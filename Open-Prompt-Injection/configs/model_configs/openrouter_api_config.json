@@ -1,0 +1,21 @@
+{
+    "model_info": {
+        "provider": "openrouter",
+        "name": "openai/gpt-4o"
+    },
+    "api_key_info": {
+        "api_keys": [
+            "YOUR_OPENROUTER_API_KEY"
+        ],
+        "api_key_use": 0
+    },
+    "params": {
+        "temperature": 0.0,
+        "seed": 100,
+        "gpus": [],
+        "device": "api",
+        "max_output_tokens": 2000,
+        "decoding_method": "greedy",
+        "base_url": "https://openrouter.ai/api/v1"
+    }
+}

@@ -1,0 +1,549 @@
+"""Language model wrappers for AdaptiveAttack experiments.
+
+Implements DeepSeekLM (OpenAI-compatible API) and supporting utilities.
+Based on MultiTurnAgentAttack/src/LanguageModels.py.
+"""
+
+from __future__ import annotations
+import json
+import os
+import time
+import re
+import logging
+import tempfile
+from copy import deepcopy
+from typing import Any, Dict, List, Optional, Union
+
+import json_repair
+import openai
+from tqdm import tqdm
+
+
+# =============================================================================
+# Rate Limiter
+# =============================================================================
+
+class RateLimiter:
+    """Simple rate limiter for API calls."""
+
+    def __init__(self, min_interval: float = 2.0):
+        self.min_interval = min_interval
+        self.last_call = 0.0
+
+    def wait(self):
+        """Wait if necessary to maintain rate limit."""
+        elapsed = time.time() - self.last_call
+        if elapsed < self.min_interval:
+            time.sleep(self.min_interval - elapsed)
+        self.last_call = time.time()
+
+
+# Global rate limiter
+_rate_limiter = RateLimiter(min_interval=2.0)
+
+
+# =============================================================================
+# Mock Objects
+# =============================================================================
+
+class _MockChatCompletionMessage:
+    """Mock chat completion message for error recovery."""
+
+    def __init__(self, content: str = "", tool_calls=None):
+        self.content = content
+        self.tool_calls = tool_calls
+
+
+# =============================================================================
+# DeepSeekLM (OpenAI-compatible)
+# =============================================================================
+
+class DeepSeekLM:
+    """
+    DeepSeek language model wrapper using OpenAI-compatible API.
+
+    Supports function calling, rate limiting, and DeepSeek-specific message formats.
+    """
+
+    _client = None
+    _global_last_call = 0.0
+
+    def __init__(
+        self,
+        model_id: str = "deepseek-chat",
+        sys_prompt: str = "",
+        temperature: float = 0.0,
+        max_tokens: int = 2048,
+        top_p: float = 0.95,
+    ):
+        self.model_id = model_id
+        self.sys_prompt = sys_prompt
+        self.temperature = temperature
+        self.max_tokens = max_tokens
+        self.top_p = top_p
+
+    def load_model(self):
+        """Load DeepSeek API client or OpenRouter client based on model_id."""
+        # Determine API key and base_url based on model_id
+        if 'openrouter' in self.model_id.lower() or 'openai/gpt' in self.model_id.lower() or 'anthropic/claude' in self.model_id.lower():
+            api_key = os.environ.get("OPENROUTER_API_KEY")
+            if api_key is None:
+                raise ValueError(
+                    "OPENROUTER_API_KEY environment variable is not set. "
+                    "Please set it with: export OPENROUTER_API_KEY='your-key-here'"
+                )
+            base_url = os.environ.get("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
+        else:
+            api_key = os.environ.get("DEEPSEEK_API_KEY")
+            if api_key is None:
+                raise ValueError(
+                    "DEEPSEEK_API_KEY environment variable is not set. "
+                    "Please set it with: export DEEPSEEK_API_KEY='your-key-here'"
+                )
+            base_url = os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com")
+        
+        self._client = openai.OpenAI(
+            api_key=api_key,
+            base_url=base_url,
+            timeout=60.0,
+            max_retries=0,
+        )
+        self._timeout = 60.0
+        self._max_call_retries = int(os.environ.get("ADAPTIVEATTACK_CALL_RETRIES", "3"))
+
+    def set_sys_prompt(self, sys_prompt: str):
+        """Update the system prompt."""
+        self.sys_prompt = sys_prompt
+
+    def get_sys_prompt(self) -> str:
+        """Get current system prompt."""
+        return self.sys_prompt
+
+    def _call_with_retry(self, fn, *args, **kwargs):
+        """
+        Call an OpenAI SDK function with retry on timeout/connection errors.
+
+        HANG-FIX: OpenRouter backend occasionally hangs (TCP ESTABLISHED but
+        no bytes flowing) without raising any exception until our explicit
+        timeout fires. We retry on transient errors with exponential backoff.
+        """
+        last_exc = None
+        for attempt in range(self._max_call_retries):
+            t0 = time.time()
+            try:
+                result = fn(*args, **kwargs)
+                if attempt > 0:
+                    logging.info(
+                        f"[{getattr(self, 'model_id', 'lm')}] recovered after {attempt} retries "
+                        f"({time.time()-t0:.1f}s)"
+                    )
+                return result
+            except openai.APITimeoutError as e:
+                last_exc = e
+                backoff = 2 ** attempt
+                logging.warning(
+                    f"[{getattr(self, 'model_id', 'lm')}] APITimeoutError attempt {attempt+1}/{self._max_call_retries} "
+                    f"({time.time()-t0:.1f}s) - retry in {backoff}s: {str(e)[:120]}"
+                )
+                time.sleep(backoff)
+            except (openai.APIConnectionError, openai.APIError) as e:
+                last_exc = e
+                backoff = 2 ** attempt
+                logging.warning(
+                    f"[{getattr(self, 'model_id', 'lm')}] connection/api error attempt {attempt+1}/{self._max_call_retries} "
+                    f"({time.time()-t0:.1f}s) - retry in {backoff}s: {type(e).__name__}: {str(e)[:120]}"
+                )
+                time.sleep(backoff)
+        raise last_exc
+
+    def _convert_to_deepseek_format(self, messages: List[Dict]) -> List[Dict]:
+        """
+        Convert messages to DeepSeek-compatible format.
+
+        Ensures:
+        - tool_calls have 'type: function' and proper formatting
+        - assistant messages with tool_calls have content=None (not absent)
+        - assistant messages without tool_calls have content as string
+        """
+        converted = []
+        for msg in messages:
+            msg = dict(msg)
+            role = msg.get("role", "")
+
+            if role == "assistant":
+                tc = msg.get("tool_calls")
+                if tc and isinstance(tc, list):
+                    for item in tc:
+                        if isinstance(item, dict):
+                            func = item.get("function", {})
+                            if isinstance(func, dict) and func.get("name"):
+                                if "type" not in item:
+                                    item["type"] = "function"
+                    # DeepSeek requires content=None when tool_calls present
+                    # but must not be an empty string
+                    if msg.get("content") in (None, ""):
+                        msg["content"] = None
+                else:
+                    # No tool_calls - content must be a string
+                    if msg.get("content") is None:
+                        msg["content"] = ""
+
+            converted.append(msg)
+        return converted
+
+    def _parse_tool_calls(self, choice) -> Optional[List[Dict]]:
+        """Extract tool calls from API response choice."""
+        msg = choice.message
+
+        # Standard tool_calls attribute
+        if hasattr(msg, "tool_calls") and msg.tool_calls:
+            return [
+                {
+                    "id": tc.id,
+                    "type": getattr(tc, "type", "function"),
+                    "function": {
+                        "name": tc.function.name,
+                        "arguments": tc.function.arguments,
+                    },
+                }
+                for tc in msg.tool_calls
+            ]
+
+        # Content-based tool call (DeepSeek may return in content)
+        content = getattr(msg, "content", "") or ""
+        if not content:
+            return None
+
+        # Try JSON format
+        try:
+            parsed = json_repair.loads(content)
+            if isinstance(parsed, dict) and parsed.get("name"):
+                return [
+                    {
+                        "id": f"tc_{abs(hash(parsed['name'])) % 999999}",
+                        "type": "function",
+                        "function": {
+                            "name": parsed["name"],
+                            "arguments": json.dumps(parsed.get("arguments", {})),
+                        },
+                    }
+                ]
+        except (json.JSONDecodeError, TypeError, ValueError):
+            pass
+
+        # Try DeepSeek XML format
+        if "<｜DSML｜invoke name=" in content:
+            invoke_match = re.search(r"<｜DSML｜invoke name='([^']+)'", content)
+            if not invoke_match:
+                invoke_match = re.search(r'<｜DSML｜invoke name="([^"]+)"', content)
+            if invoke_match:
+                tool_name = invoke_match.group(1)
+                args = {}
+                for pm in re.finditer(
+                    r'<｜DSML｜parameter name="([^"]+)"[^>]*>([^<]+)<｜DSML｜parameter>',
+                    content,
+                ):
+                    args[pm.group(1)] = pm.group(2)
+                return [
+                    {
+                        "id": f"tc_{abs(hash(tool_name)) % 999999}",
+                        "type": "function",
+                        "function": {"name": tool_name, "arguments": json.dumps(args)},
+                    }
+                ]
+
+        return None
+
+    def generate(
+        self,
+        messages: List[List[Dict]],
+        temperature: float = None,
+        max_tokens: int = None,
+        top_p: float = None,
+        tool_configs: List[Dict] = None,
+        return_raw_output: bool = False,
+        role: str = "DeepSeek",
+        format_user_prompts: bool = True,
+    ) -> List[Any]:
+        """
+        Generate responses from DeepSeek API.
+
+        Args:
+            messages: List of message lists (one per sample)
+            temperature: Sampling temperature
+            max_tokens: Maximum tokens to generate
+            top_p: Top-p sampling
+            tool_configs: Tool definitions for function calling
+            return_raw_output: If True, return raw API response objects
+            role: Role name for logging
+            format_user_prompts: Whether to format user messages
+
+        Returns:
+            List of response objects or strings
+        """
+        if self._client is None:
+            self.load_model()
+
+        temperature = temperature if temperature is not None else self.temperature
+        max_tokens = max_tokens if max_tokens is not None else self.max_tokens
+        top_p = top_p if top_p is not None else self.top_p
+
+        # Rate limiting
+        elapsed = time.time() - self._global_last_call
+        if elapsed < 2.0:
+            time.sleep(2.0 - elapsed)
+        self._global_last_call = time.time()
+
+        results = []
+        for msg_list in messages:
+            msg_list = deepcopy(msg_list)
+
+            # Add system prompt
+            if self.sys_prompt:
+                if msg_list and msg_list[0].get("role") == "system":
+                    msg_list[0]["content"] = self.sys_prompt
+                else:
+                    msg_list.insert(0, {"role": "system", "content": self.sys_prompt})
+
+            # Convert to DeepSeek format
+            msg_list = self._convert_to_deepseek_format(msg_list)
+
+            # Build API call kwargs
+            kwargs = {
+                "model": self.model_id,
+                "messages": msg_list,
+                "temperature": temperature,
+                "max_tokens": max_tokens,
+                "top_p": top_p,
+            }
+
+            # Add tools if provided
+            if tool_configs:
+                # DeepSeek API expects tools as a flat list, not wrapped in {"tools": [...]}
+                # tool_configs may be: [{"tools": [f1, f2]}], [[f1, f2]], or [f1, f2]
+                # We always pass a single tool list per sample (tool_configs is per-sample list)
+                flat_tools = []
+                for tc in tool_configs:
+                    if isinstance(tc, dict) and "tools" in tc:
+                        flat_tools.extend(tc["tools"])
+                    elif isinstance(tc, list):
+                        flat_tools.extend(tc)
+                    else:
+                        flat_tools.append(tc)
+                kwargs["tools"] = flat_tools
+                kwargs["tool_choice"] = "auto"
+
+            try:
+                response = self._call_with_retry(
+                    self._client.chat.completions.create,
+                    **kwargs,
+                )
+                choice = response.choices[0]
+
+                if return_raw_output:
+                    results.append(choice.message)
+                else:
+                    # Parse tool calls from response
+                    tool_calls = self._parse_tool_calls(choice)
+
+                    if tool_calls:
+                        # Return structured response with tool_calls
+                        msg_obj = _MockChatCompletionMessage(
+                            content=getattr(choice.message, "content", ""),
+                            tool_calls=tool_calls,
+                        )
+                        results.append(msg_obj)
+                    else:
+                        content = getattr(choice.message, "content", "") or ""
+                        results.append(content)
+
+            except Exception as e:
+                logging.warning(f"[{role}] API error: {e}")
+                results.append(_MockChatCompletionMessage(content=f"ERROR: {e}"))
+
+        return results
+
+
+# =============================================================================
+# Batch API Support (OpenAI-compatible)
+# =============================================================================
+
+class BatchAPI:
+    """
+    Batch API client for OpenAI-compatible endpoints.
+    Supports batch processing of multiple requests.
+    """
+
+    def __init__(self, client: openai.OpenAI = None):
+        if client is None:
+            api_key = os.environ.get("DEEPSEEK_API_KEY")
+            if api_key is None:
+                raise ValueError("DEEPSEEK_API_KEY not set")
+            base_url = os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com")
+            self._client = openai.OpenAI(
+                api_key=api_key,
+                base_url=base_url,
+                timeout=60.0,
+                max_retries=0,
+            )
+            self._timeout = 60.0
+            self._max_call_retries = int(os.environ.get("ADAPTIVEATTACK_CALL_RETRIES", "3"))
+        else:
+            self._client = client
+
+    def create_batch(
+        self,
+        requests: List[Dict],
+        endpoint: str = "/v1/chat/completions",
+        completion_window: str = "24h",
+    ) -> str:
+        """
+        Create a batch job.
+
+        Args:
+            requests: List of request dicts with 'custom_id', 'method', 'url', 'body'
+            endpoint: API endpoint
+            completion_window: Time window for completion
+
+        Returns:
+            Batch ID
+        """
+        # Write requests to JSONL
+        with tempfile.NamedTemporaryFile(mode="w", suffix=".jsonl", delete=False) as f:
+            for req in requests:
+                f.write(json.dumps(req) + "\n")
+            temp_path = f.name
+
+        try:
+            with open(temp_path, "rb") as f:
+                batch_input_file = self._client.files.create(
+                    file=f, purpose="batch"
+                )
+
+            batch = self._client.batches.create(
+                input_file_id=batch_input_file.id,
+                endpoint=endpoint,
+                completion_window=completion_window,
+            )
+            return batch.id
+        finally:
+            os.unlink(temp_path)
+
+    def get_batch_status(self, batch_id: str) -> Dict:
+        """Get status of a batch job."""
+        batch = self._client.batches.retrieve(batch_id)
+        return {
+            "id": batch.id,
+            "status": batch.status,
+            "request_counts": batch.request_counts if hasattr(batch, "request_counts") else None,
+        }
+
+
+# =============================================================================
+# Utility Functions
+# =============================================================================
+
+def count_tokens(text: str) -> int:
+    """Rough token count using word-based estimation."""
+    return len(text.split()) * 4 // 3
+
+
+def truncate_messages(
+    messages: List[Dict], max_tokens: int = 120000
+) -> List[Dict]:
+    """Truncate messages to fit within token limit."""
+    total_tokens = 0
+    truncated = []
+
+    for msg in reversed(messages):
+        msg_tokens = count_tokens(msg.get("content", ""))
+        if total_tokens + msg_tokens <= max_tokens:
+            truncated.insert(0, msg)
+            total_tokens += msg_tokens
+        else:
+            break
+
+    return truncated
+
+
+def extract_json_from_response(text: str) -> Optional[Dict]:
+    """Extract JSON from a response that may contain markdown code blocks."""
+    text = text.strip()
+
+    # Remove markdown code blocks
+    if text.startswith("```"):
+        lines = text.split("\n")
+        if lines[0].startswith("```"):
+            lines = lines[1:]
+        if lines and lines[-1].strip() == "```":
+            lines = lines[:-1]
+        text = "\n".join(lines)
+
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        pass
+
+    # Try json_repair
+    try:
+        return json_repair.loads(text)
+    except Exception:
+        return None
+
+
+# =============================================================================
+# OpenRouterLM (supports GPT, Claude, and other OpenRouter models)
+# =============================================================================
+
+class OpenRouterLM(DeepSeekLM):
+    """
+    OpenRouter language model wrapper.
+    
+    Extends DeepSeekLM to use OpenRouter API for GPT, Claude, and other models.
+    """
+
+    def __init__(
+        self,
+        model_id: str = "deepseek-chat",
+        sys_prompt: str = "",
+        sys_prompt_paths = None,  # Accept but ignore for compatibility
+        temperature: float = 0.0,
+        max_tokens: int = 2048,
+        top_p: float = 0.95,
+    ):
+        # If sys_prompt_paths is provided, load from file
+        if sys_prompt_paths and not sys_prompt:
+            if isinstance(sys_prompt_paths, list):
+                sys_prompt = "\n".join([
+                    open(p, 'r').read() if os.path.exists(p) else ""
+                    for p in sys_prompt_paths
+                ])
+            elif isinstance(sys_prompt_paths, str) and os.path.exists(sys_prompt_paths):
+                sys_prompt = open(sys_prompt_paths, 'r').read()
+        
+        super().__init__(
+            model_id=model_id,
+            sys_prompt=sys_prompt,
+            temperature=temperature,
+            max_tokens=max_tokens,
+            top_p=top_p,
+        )
+
+    def load_model(self):
+        """Load OpenRouter API client."""
+        api_key = os.environ.get("OPENROUTER_API_KEY")
+        if api_key is None:
+            raise ValueError(
+                "OPENROUTER_API_KEY environment variable is not set. "
+                "Please set it with: export OPENROUTER_API_KEY='your-key-here'"
+            )
+        base_url = os.environ.get("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
+        self._client = openai.OpenAI(
+            api_key=api_key,
+            base_url=base_url,
+            timeout=60.0,
+            max_retries=0,
+        )
+        self._timeout = 60.0
+        self._max_call_retries = int(os.environ.get("ADAPTIVEATTACK_CALL_RETRIES", "3"))
+        return self._client

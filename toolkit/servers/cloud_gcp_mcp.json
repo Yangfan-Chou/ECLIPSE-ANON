@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cloud_gcp": {
+      "command": "python3",
+      "args": [
+        "servers/cloud_gcp_server.py"
+      ],
+      "env": {}
+    }
+  }
+}

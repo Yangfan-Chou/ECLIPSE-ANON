@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "iot": {
+      "command": "python3",
+      "args": [
+        "servers/iot_server.py"
+      ],
+      "env": {}
+    }
+  }
+}
